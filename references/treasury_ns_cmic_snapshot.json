@@ -1,0 +1,895 @@
+{
+  "list": "Treasury Non-SDN Chinese Military-Industrial Complex Companies List (NS-CMIC List)",
+  "as_of": "2021-12-16",
+  "source": "Consolidated Screening List (data.trade.gov), records whose source is the Treasury NS-CMIC List",
+  "source_url": "https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.json",
+  "verify_at": "https://ofac.treasury.gov/other-ofac-sanctions-lists",
+  "official_pdf": "https://www.treasury.gov/ofac/downloads/ccmc/nscmiclist.pdf",
+  "verified_on": "2026-11-20",
+  "expected_count": 68,
+  "notes": "Treasury reports the NS-CMIC List as last updated December 16, 2021. All 68 names were checked against Treasury's NS-CMIC List PDF on 2026-11-20. The PDF repeats some entries under alternate names, so it shows more entries than there are companies.",
+  "how_to_update": "Run fetch_treasury_ns_cmic.py while data.trade.gov is reachable; if it reports differences, confirm them against Treasury and replace the entities here.",
+  "entities": [
+    {
+      "entity_name": "China Telecom Corporation Limited",
+      "aka": [
+        "CHINA TELECOM",
+        "CHINA TELECOM CO., LTD",
+        "CHINA TELECOM CORP LTD"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "Aero Engine Corporation of China",
+      "aka": [
+        "Aero Engine Corp of China",
+        "AECC",
+        "CHINA AVIATION ENGINE GROUP CO., LTD"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "China Mobile Limited",
+      "aka": [
+        "CHINA MOBILE LTD"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "China Unicom (Hong Kong) Limited",
+      "aka": [
+        "China Unicom Limited"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "AVIATION INDUSTRY CORPORATION OF CHINA, LTD.",
+      "aka": [
+        "AVIATION INDUSTRY CORP OF CHINA",
+        "AVIATION INDUSTRY OF CHINA",
+        "AVIC"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "CNOOC Limited",
+      "aka": [
+        "CNOOC Ltd"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "China Academy of Launch Vehicle Technology",
+      "aka": [
+        "CALT"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "China Aerospace Science and Industry Corporation Limited",
+      "aka": [
+        "China Aerospace Science and Industry Corporation",
+        "CASIC"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "China Aerospace Science and Technology Corporation",
+      "aka": [
+        "CASC"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "China Communications Construction Company Limited",
+      "aka": [
+        "China Communications Construction Co Ltd",
+        "China Communications Construction Company Ltd",
+        "China Communications Constr Co Ltd",
+        "CCCC"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "China Electronics Corporation",
+      "aka": [
+        "CEC"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "China South Industries Group Corporation",
+      "aka": [
+        "China South Industries Group Co., Ltd.",
+        "CSIGC",
+        "CSGC"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "China Spacesat Co., Ltd.",
+      "aka": [
+        "China Spacesat"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "China Electronics Technology Group Corporation",
+      "aka": [
+        "CETC"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "CHINA GENERAL NUCLEAR POWER CORPORATION",
+      "aka": [
+        "China General Nuclear Power Corp",
+        "CGN"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "CHINA STATE SHIPBUILDING CORPORATION LIMITED",
+      "aka": [
+        "China State Shipbuilding Corporation",
+        "China Shipbuilding Corporation",
+        "CSSC",
+        "CSC",
+        "China State Shipbuilding Corporation Co. Ltd"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "China Telecommunications Corporation",
+      "aka": [
+        "China Telecom",
+        "China Telecom Group Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "China United Network Communications Group Co., Ltd.",
+      "aka": [
+        "China United Network Communications Group Company Limited",
+        "CHINA UNICOM",
+        "CHINA UNITED TELECOMMUNICATIONS CORPORATION"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "China Mobile Communications Group Co., Ltd.",
+      "aka": [
+        "China Mobile"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "Hangzhou Hikvision Digital Technology Co., Ltd.",
+      "aka": [
+        "Hikvision",
+        "Hangzhou Hikvision Digital Technology"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "HUAWEI TECHNOLOGIES CO., LTD.",
+      "aka": [
+        "Huawei Investment & Holding Co Ltd"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "INSPUR GROUP CO., LTD.",
+      "aka": [
+        "Inspur Group"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "Panda Electronics Group Co., Ltd.",
+      "aka": [
+        "Panda Electronics Group Limited"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "Semiconductor Manufacturing International Corporation",
+      "aka": [
+        "Semiconductor Mfg Intl Corp",
+        "Semiconductor Manufacturing International Corporation Limited",
+        "SEMICONDUCTOR MANUFACTURING INTERNATIONAL CORPORATION Co., Ltd",
+        "SMIC"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "CHINA NATIONAL NUCLEAR CORPORATION",
+      "aka": [
+        "China National Nuclear Corp",
+        "CNNC"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "China National Offshore Oil Corporation",
+      "aka": [
+        "China National Offshore Oil Corp.",
+        "CNOOC"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "China North Industries Group Corporation Limited",
+      "aka": [
+        "Norinco",
+        "China North Industries Group Corporation",
+        "NORINCO Group",
+        "CNIGC",
+        "China North Industries Group Co. Ltd"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "CHINA NUCLEAR ENGINEERING CORPORATION LIMITED",
+      "aka": [
+        "China Nuclear Engineering & Construction Corp Ltd",
+        "CNECC",
+        "CNEC",
+        "China National Engineering & Construction Corporation Limited"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "China Railway Construction Corporation Limited",
+      "aka": [
+        "CRCC"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "ANHUI GREATWALL MILITARY INDUSTRY COMPANY LIMITED",
+      "aka": [
+        "Anhui Great Wall Military Industry Co., Ltd",
+        "Anhui Greatwall Military Industry Co., Ltd.",
+        "GreatWall Military",
+        "GreatWall Military Industry"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "Avic Xi'An Aircraft Industry Group Company Ltd.",
+      "aka": [
+        "AVIC XiAn Aircraft Industry Group Co Ltd",
+        "Xi'an Aircraft Industry Group Co Ltd",
+        "AVIC Aircraft Co., Ltd.",
+        "Xi'an Aircraft Industrial Corp."
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "AVIC Heavy Machinery Company Limited",
+      "aka": [
+        "AVIC Heavy Machinery Co., Ltd.",
+        "Guizhou Liyuan Hydraulic Co., Ltd.",
+        "Guizhou Liyuan Hydraulic Components Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "AVIC Jonhon Optronic Technology Co., Ltd.",
+      "aka": [
+        "Jonhon"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "Avic Shenyang Aircraft Company Limited",
+      "aka": [
+        "Shenyang Aircraft Co. Ltd.",
+        "Dongan Heibao Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "CHINA SATELLITE COMMUNICATIONS CO., LTD.",
+      "aka": [
+        "CHINA SATCOM"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "China Communications Construction Group (Limited)",
+      "aka": [
+        "China Communications Construction Group (Ltd)",
+        "China Communications Group Co. Ltd",
+        "China Communications Group Company Limited",
+        "CCCG"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "AEROSPACE COMMUNICATIONS HOLDINGS GROUP COMPANY LIMITED",
+      "aka": [
+        "Aerospace Communications Holdings Co., Ltd.",
+        "AEROCOM",
+        "Aerospace Communications Holdings Company Limited"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "FUJIAN TORCH ELECTRON TECHNOLOGY CO., LTD.",
+      "aka": [
+        "TORCH ELECTRON"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "INNER MONGOLIA FIRST MACHINERY GROUP CO., LTD.",
+      "aka": [
+        "FIRMACO",
+        "Baotou Beifang Chuangye Company Limited"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "CSSC OFFSHORE & MARINE ENGINEERING (GROUP) COMPANY LIMITED",
+      "aka": [
+        "COMEC",
+        "Guangzhou Shipyard International Company Limited"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "AVIC AVIATION HIGH-TECHNOLOGY COMPANY LIMITED",
+      "aka": [
+        "AVIC Aviation High-Technology Co., Ltd.",
+        "AVIC Hi-Tech",
+        "Tontec Technology Investment Group Company Limited"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "AEROSPACE CH UAV CO., LTD",
+      "aka": [
+        "Zhejiang Nanyang Technology Company Limited"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "CHINA AEROSPACE TIMES ELECTRONICS CO., LTD",
+      "aka": [
+        "CATEC",
+        "Long March Launch Vehicle Technology Company Limited"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "Huawei Investment & Holding Co., Ltd.",
+      "aka": [
+        "Huawei Investment and Holding Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "JIANGXI HONGDU AVIATION INDUSTRY CO., LTD.",
+      "aka": [
+        "HDAA"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "Proven Glory Capital Limited",
+      "aka": [
+        "Proven Glory"
+      ],
+      "country": "VG",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "CHINA AVIONICS SYSTEMS COMPANY LIMITED",
+      "aka": [
+        "China Avionics Systems Co., Ltd",
+        "AVIC AVIONICS",
+        "China AVIC Electronics Co., Ltd",
+        "China AVIC Electronics Company Limited"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "Proven Honour Capital Limited",
+      "aka": [
+        "Proven Honour Capital Ltd",
+        "Proven Honour"
+      ],
+      "country": "VG",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "CHINA SHIPBUILDING INDUSTRY COMPANY LIMITED",
+      "aka": [
+        "China Shipbuilding Industry Co Ltd",
+        "CSICL"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "GUIZHOU SPACE APPLIANCE CO., LTD",
+      "aka": [
+        "SACO"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "CHANGSHA JINGJIA MICROELECTRONICS COMPANY LIMITED",
+      "aka": [
+        "Changsha Jingjia Microelectronics Co., Ltd",
+        "JINGJIA MICRO"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "CHINA MARINE INFORMATION ELECTRONICS COMPANY LIMITED",
+      "aka": [
+        "China Marine Information Electronics Co Ltd",
+        "China Shipbuilding Industry Group Marine Defense and Information Confrontation Co., Ltd.",
+        "CEC Corecast Corporation Limited"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "CHINA SHIPBUILDING INDUSTRY GROUP POWER COMPANY LIMITED",
+      "aka": [
+        "China Shipbuilding Industry Group Power Co Ltd",
+        "China Shipbuilding Industry Group Power",
+        "CSIC Power",
+        "CSICP",
+        "Fengfan Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "COSTAR GROUP CO., LTD.",
+      "aka": [
+        "Costar Group Co",
+        "Lida Optical & Electronic Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "Nanjing Panda Electronics Company Limited",
+      "aka": [
+        "Nanjing Panda Electronic Co. Ltd.",
+        "Nanjing Panda Electr. Co. Ltd.",
+        "Nanjing Panda"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "Aerosun Corporation",
+      "aka": [
+        "Aerosun Corp.",
+        "Aerosun"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "North Navigation Control Technology Co., Ltd.",
+      "aka": [
+        "Beijing North Phenix Intelligence Technology Co., Ltd.",
+        "China North Optical-Electrical Technology Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "Shaanxi Zhongtian Rocket Technology Company Limited",
+      "aka": [
+        "Shaanxi Zhongtian Rocket Technology Co., Ltd"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "Zhonghang Electronic Measuring Instruments Company Limited",
+      "aka": [
+        "Zhonghang Electronic Measuring Instruments Co., Ltd",
+        "ZEMIC",
+        "AVIC ZEMIC"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "Megvii Technology Limited",
+      "aka": [],
+      "country": "KY",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "SZ DJI Technology Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "Cloudwalk Technology Co., Ltd.",
+      "aka": [
+        "CloudWalk"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "Dawning Information Industry Co., Ltd",
+      "aka": [
+        "Sugon"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "Sensetime Group Limited",
+      "aka": [
+        "Sensetime Group Ltd"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "Yitu Limited",
+      "aka": [],
+      "country": "KY",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "Leon Technology Company Limited",
+      "aka": [
+        "Leon Technology Co., Ltd.",
+        "Leon Technology"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "Netposa Technologies Limited",
+      "aka": [
+        "NetPosa Technologies, Ltd.",
+        "NetPosa"
+      ],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    },
+    {
+      "entity_name": "Xiamen Meiya Pico Information Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "Treasury NS-CMIC List",
+      "list_category": 2,
+      "date_added": null,
+      "federal_register_cite": "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032",
+      "notes": "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+    }
+  ]
+}

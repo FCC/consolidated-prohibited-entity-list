@@ -1,164 +1,95 @@
-import html
 """
 fetch_treasury_ns_cmic.py
-Fetches the Treasury NS-CMIC (Non-SDN Chinese Military-Industrial Complex Companies) list.
-Primary: XML download. Fallback: HTML page scrape.
-Outputs: output/raw/treasury_ns_cmic.json
+Builds output/raw/treasury_ns_cmic.json, the Treasury Non-SDN Chinese
+Military-Industrial Complex Companies List (NS-CMIC List, 31 CFR Part 586).
+
+Primary source: the Consolidated Screening List (CSL) published at
+data.trade.gov, which carries Treasury's NS-CMIC records. This is the same
+download fetch_bis_entity_list.py uses.
+
+Backup source: references/treasury_ns_cmic_snapshot.json, a reviewed copy.
+
+Why the change: the old Treasury XML address now returns "404 Not Found", and
+the old web-page fallback picked up a page heading ("Guidance for Specific
+Industries") as if it were a company, producing a one-record list.
+
+This script never writes an empty or obviously short list.
 """
 
-import json
-import os
-import re
-import requests
-import xml.etree.ElementTree as ET
-from bs4 import BeautifulSoup
+from reference_snapshots import SnapshotError, load_snapshot, stop, write_output
+from fetch_bis_entity_list import load_csl_data, parse_record
+
+SNAPSHOT_FILE = "treasury_ns_cmic_snapshot.json"
+OUTPUT_FILE = "treasury_ns_cmic.json"
+CMIC_SOURCE = ("Non-SDN Chinese Military-Industrial Complex Companies List (CMIC) "
+               "- Treasury Department")
+CITE = "31 CFR Part 586; E.O. 13959, as amended by E.O. 14032"
+NOTE = "Non-SDN Chinese Military-Industrial Complex Companies List (31 CFR Part 586)."
+# Use the live data only if it has at least 90% as many records as the snapshot.
+MIN_LIVE_SHARE = 0.9
 
 
-def sanitize_text(value, max_length=1000):
-    """
-    Sanitize a string sourced from untrusted external data (CWE-80, CWE-99).
-    - Strips HTML tags (defense-in-depth beyond BeautifulSoup's get_text)
-    - Removes ASCII control characters
-    - Truncates to max_length
-    - Returns empty string for non-string input
-    """
-    if not isinstance(value, str):
-        return ""
-    # Strip any residual HTML tags
-    value = re.sub(r"<[^>]*>", "", value)
-    # Remove control characters (keep printable + tab)
-    value = re.sub(r"[\x00-\x08\x0b-\x1f\x7f]", "", value)
-    value = html.escape(value, quote=True)
-    return value.strip()[:max_length]
-
-OUTPUT_DIR = os.path.join(os.path.dirname(__file__), "..", "output", "raw")
-
-XML_URL = "https://www.treasury.gov/ofac/downloads/nscmic.xml"
-PAGE_URL = "https://home.treasury.gov/policy-issues/financial-sanctions/consolidated-sanctions-list/non-sdn-chinese-military-industrial-complex-companies-list-ns-cmic-list"
+def _key(name):
+    return "".join(ch for ch in name.lower() if ch.isalnum())
 
 
-def parse_xml(xml_bytes):
+def fetch_live():
+    records = load_csl_data()
+    if not records:
+        return []
     entities = []
-    try:
-        root = ET.fromstring(xml_bytes)
-        ns = {"ofac": "https://sanctionslistservice.ofac.treas.gov/api/PublicationsService/v2"}
-
-        # Try namespaced parse first
-        entries = root.findall(".//ofac:sdnEntry", ns) or root.findall(".//sdnEntry")
-
-        for entry in entries:
-            # Entity name
-            last = sanitize_text(entry.findtext(".//lastName") or entry.findtext(".//ofac:lastName", namespaces=ns) or "")
-            first = sanitize_text(entry.findtext(".//firstName") or entry.findtext(".//ofac:firstName", namespaces=ns) or "")
-            name = f"{last} {first}".strip() if first else last.strip()
-
-            if not name:
-                continue
-
-            # AKAs
-            akas = []
-            for aka in entry.findall(".//aka") or entry.findall(".//ofac:aka", ns):
-                aka_last = sanitize_text(aka.findtext("lastName") or aka.findtext("ofac:lastName", namespaces=ns) or "")
-                aka_first = sanitize_text(aka.findtext("firstName") or aka.findtext("ofac:firstName", namespaces=ns) or "")
-                aka_name = f"{aka_last} {aka_first}".strip() if aka_first else aka_last.strip()
-                if aka_name:
-                    akas.append(aka_name)
-
-            # Country
-            address = entry.find(".//address") or entry.find(".//ofac:address", ns)
-            country = ""
-            if address is not None:
-                country = sanitize_text(address.findtext("country") or address.findtext("ofac:country", namespaces=ns) or "")
-
-            entities.append({
-                "entity_name": name,
-                "aka": akas,
-                "country": country or "China",  # NS-CMIC is inherently China-focused
-                "source_list": "Treasury NS-CMIC List",
-                "list_category": 2,
-                "date_added": None,
-                "federal_register_cite": "31 CFR Part 586; E.O. 13959",
-                "notes": "Non-SDN Chinese Military-Industrial Complex Companies List",
-            })
-    except ET.ParseError as e:
-        print(f"[CMIC] XML parse error: {e}")
-
+    for item in records:
+        if item.get("source") != CMIC_SOURCE:
+            continue
+        e = parse_record(item, "Treasury NS-CMIC List", 2)
+        if not e:
+            continue
+        e["federal_register_cite"] = e.get("federal_register_cite") or CITE
+        e["notes"] = NOTE
+        entities.append(e)
+    print(f"[CMIC] {len(entities)} NS-CMIC records found in the Consolidated Screening List")
     return entities
 
 
-def scrape_page_fallback():
-    """Fallback: scrape the Treasury webpage for NS-CMIC company names."""
-    print("[CMIC] Attempting HTML page scrape fallback")
-    r = requests.get(PAGE_URL, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
-    r.raise_for_status()
-    soup = BeautifulSoup(r.text, "lxml")
-    entities = []
-
-    # Company name signals -- must contain at least one of these to be accepted
-    COMPANY_SIGNALS = (
-        " Co.", " Corp.", " Corporation", " Inc.", " Ltd.", " LLC", " L.L.C.",
-        " Group", " Holdings", " Technology", " Technologies", " Systems",
-        " Microelectronics", " Semiconductor", " Aviation", " Aerospace",
-        " Defense", " Defence", " Industries", " International", " Investments",
-        " Enterprises", " Solutions", " Networks", " Communications",
-        " Electronics", " Manufacturing", " Energy", " Capital", " Partners",
-    )
-    # Navigation/boilerplate patterns to reject
-    NAV_PATTERNS = (
-        "OFAC", "Sanctions", "SDN", "Contact", "Search", "Submit",
-        "About", "Recent", "List Service", "Programs", "Country Information",
-        "Cuba", "Iran", "Russia", "Korea", "Venezuela", "Narcotics", "Cyber",
-    )
-
-    for li in soup.select("ul li, ol li"):
-        text = sanitize_text(li.get_text(strip=True))
-        if not text or len(text) < 5 or len(text) > 300:
-            continue
-        # Reject navigation boilerplate
-        if any(nav in text for nav in NAV_PATTERNS):
-            continue
-        # Must contain at least one company name signal
-        if not any(sig in text for sig in COMPANY_SIGNALS):
-            continue
-        entities.append({
-                "entity_name": text,
-                "aka": [],
-                "country": "China",
-                "source_list": "Treasury NS-CMIC List",
-                "list_category": 2,
-                "date_added": None,
-                "federal_register_cite": "31 CFR Part 586",
-                "notes": "Parsed from Treasury HTML page",
-            })
-    return entities
+def report_differences(live, snapshot):
+    live_keys = {_key(e["entity_name"]) for e in live}
+    snap_keys = {_key(e["entity_name"]) for e in snapshot}
+    added = [e["entity_name"] for e in live if _key(e["entity_name"]) not in snap_keys]
+    removed = [e["entity_name"] for e in snapshot if _key(e["entity_name"]) not in live_keys]
+    if not added and not removed:
+        print(f"[CMIC] Live data matches references/{SNAPSHOT_FILE}.")
+        return
+    print(f"[CMIC] NOTE: The live data differs from references/{SNAPSHOT_FILE}. "
+          "Confirm the change with Treasury and update the snapshot.")
+    for name in added:
+        print(f"    live data only:   {name}")
+    for name in removed:
+        print(f"    snapshot only:    {name}")
 
 
 def fetch():
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
-    entities = []
-
-    # Try XML first
     try:
-        print(f"[CMIC] Fetching XML from {XML_URL}")
-        r = requests.get(XML_URL, timeout=60, headers={"User-Agent": "Mozilla/5.0"})
-        r.raise_for_status()
-        entities = parse_xml(r.content)
-        print(f"[CMIC] Parsed {len(entities)} entities from XML")
-    except Exception as e:
-        print(f"[CMIC] XML fetch failed: {e}")
+        snapshot, meta = load_snapshot(SNAPSHOT_FILE)
+    except SnapshotError as e:
+        stop(str(e))
 
-    # Fallback to HTML scrape
-    if not entities:
-        try:
-            entities = scrape_page_fallback()
-            print(f"[CMIC] Scraped {len(entities)} entities from HTML")
-        except Exception as e:
-            print(f"[CMIC] HTML scrape also failed: {e}")
+    live = fetch_live()
+    if live and len(live) >= MIN_LIVE_SHARE * len(snapshot):
+        report_differences(live, snapshot)
+        entities, source_used = live, "Consolidated Screening List (data.trade.gov)"
+    else:
+        if live:
+            print(f"[CMIC] WARNING: The live data gave only {len(live)} records "
+                  f"(snapshot has {len(snapshot)}). Using the snapshot instead.")
+        print(f"[CMIC] Using references/{SNAPSHOT_FILE} "
+              f"(list as of {meta.get('as_of')}, verified {meta.get('verified_on')}).")
+        entities, source_used = snapshot, f"references/{SNAPSHOT_FILE}"
 
-    out = os.path.join(OUTPUT_DIR, "treasury_ns_cmic.json")
-    with open(out, "w") as f:
-        json.dump(entities, f, indent=2)
-    print(f"[CMIC] {len(entities)} entities → {out}")
+    try:
+        path = write_output(OUTPUT_FILE, entities)
+    except SnapshotError as e:
+        stop(str(e))
+    print(f"[CMIC] {len(entities)} entities -> {path} (source: {source_used})")
     return entities
 
 

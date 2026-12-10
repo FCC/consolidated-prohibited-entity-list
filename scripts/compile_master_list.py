@@ -9,9 +9,14 @@ Outputs:
   output/run_summary.txt
   output/changes_YYYYMMDD.csv  (only when --diff is passed)
 
+Every source in REQUIRED_SOURCES must be present and non-empty, or the script
+stops without writing a master list. federal_register_ndaa.json (leads for
+manual review) is never included.
+
 Usage:
-  python compile_master_list.py           # standard compile
-  python compile_master_list.py --diff    # compile + diff against last snapshot
+  python compile_master_list.py                  # standard compile
+  python compile_master_list.py --diff           # compile + diff against last snapshot
+  python compile_master_list.py --allow-partial  # build anyway; files are marked _INCOMPLETE
 """
 
 import csv
@@ -34,7 +39,21 @@ SCRIPT_DIR = os.path.dirname(__file__)
 RAW_DIR = os.path.join(SCRIPT_DIR, "..", "output", "raw")
 OUT_DIR = os.path.join(SCRIPT_DIR, "..", "output")
 
-FUZZY_THRESHOLD = 92  # minimum similarity score (0-100) to treat as duplicate
+FUZZY_THRESHOLD = 92  # minimum similarity score (0-100) to consider two names
+# Two names that pass the threshold are merged only if they also pass the
+# safety checks in is_same_entity() below. Without those checks, distinct
+# designations such as "CSSC 701st Research Institute" and "CSSC 702nd
+# Research Institute", or "SMIC (Beijing)" and "SMIC (Tianjin)", were merged
+# and one name disappeared from the list.
+
+# Country names used by some sources, mapped to the 2-letter codes used by the
+# others, so the same company is compared under one country.
+COUNTRY_CODES = {
+    "china": "CN", "people's republic of china": "CN", "prc": "CN",
+    "hong kong": "HK", "macau": "MO", "macao": "MO",
+    "russia": "RU", "russian federation": "RU",
+    "iran": "IR", "north korea": "KP", "cuba": "CU", "venezuela": "VE",
+}
 
 FIELDS = [
     "entity_name",
@@ -66,54 +85,107 @@ def normalize_name(name):
     return name
 
 
-def load_all_raw():
-    """Load all raw JSON files from output/raw/."""
+def normalize_country(value):
+    """Return a 2-letter country code where possible ("China" -> "CN")."""
+    value = (value or "").strip()
+    if not value:
+        return ""
+    return COUNTRY_CODES.get(value.lower(), value.upper() if len(value) == 2 else value)
+
+
+# The source files that must all be present, and non-empty, for a complete build.
+REQUIRED_SOURCES = [
+    ("covered_list.json", "fetch_covered_list.py"),
+    ("bis_entity_list.json", "fetch_bis_entity_list.py"),
+    ("bis_meu_list.json", "fetch_bis_entity_list.py"),
+    ("uflpa.json", "fetch_uflpa.py"),
+    ("ndaa_5949.json", "fetch_ndaa_lists.py"),
+    ("ndaa_1260h.json", "fetch_ndaa_lists.py"),
+    ("treasury_ns_cmic.json", "fetch_treasury_ns_cmic.py"),
+    ("foreign_adversaries.json", "fetch_foreign_adversaries.py"),
+]
+
+# Files that are written to output/raw/ but are NOT part of the master list.
+# federal_register_ndaa.json holds regex leads for manual review, not confirmed entries.
+EXCLUDED_FILES = {"federal_register_ndaa.json"}
+
+
+def load_all_raw(allow_partial=False):
+    """
+    Load the required source files from output/raw/.
+    Stops with an error if any required file is missing, unreadable, or empty,
+    unless allow_partial is True. Returns (entities, source_counts, problems).
+    """
     all_entities = []
-    raw_files = sorted(glob(os.path.join(RAW_DIR, "*.json")))
-
-    if not raw_files:
-        print(f"ERROR: No raw files found in {RAW_DIR}")
-        print("Run the individual fetch_*.py scripts first.")
-        sys.exit(1)
-
     source_counts = {}
-    for path in raw_files:
-        fname = os.path.basename(path)
-        # CWE-73: Validate path is inside expected RAW_DIR before opening
+    problems = []
+    expected_dir = os.path.realpath(RAW_DIR)
+
+    for fname, script in REQUIRED_SOURCES:
+        path = os.path.join(RAW_DIR, fname)
         resolved = os.path.realpath(path)
-        expected_dir = os.path.realpath(RAW_DIR)
+        # CWE-73: Validate path is inside expected RAW_DIR before opening
         if not resolved.startswith(expected_dir + os.sep):
-            print(f"  WARNING: Skipping {fname} -- path outside expected directory")
+            problems.append(f"{fname}: path outside expected directory")
+            continue
+        if not os.path.exists(resolved):
+            problems.append(f"{fname} is missing (run {script})")
+            print(f"  MISSING          {fname}  (run {script})")
             continue
         try:
             with open(resolved, encoding="utf-8") as f:
                 data = json.load(f)
-            count = len(data)
-            flag = " *** 0 ENTITIES — FETCH MAY HAVE FAILED ***" if count == 0 else ""
-            print(f"  Loaded {count:>5} entities from {fname}{flag}")
-            all_entities.extend(data)
-            if data:
-                src = data[0].get("source_list", fname)
-                source_counts[src] = source_counts.get(src, 0) + count
-            else:
-                source_counts[fname] = 0
         except Exception as e:
-            print(f"  WARNING: Could not load {fname}: {e}")
+            problems.append(f"{fname} could not be read: {e}")
+            print(f"  UNREADABLE       {fname}: {e}")
+            continue
+        if not isinstance(data, list) or not data:
+            problems.append(f"{fname} has 0 entities (re-run {script})")
+            print(f"  Loaded     0 entities from {fname} *** EMPTY ***")
+            source_counts[fname] = 0
+            continue
+        print(f"  Loaded {len(data):>5} entities from {fname}")
+        for e in data:
+            e["country"] = normalize_country(e.get("country"))
+        all_entities.extend(data)
+        src = data[0].get("source_list", fname)
+        source_counts[src] = source_counts.get(src, 0) + len(data)
 
-    return all_entities, source_counts
+    for path in sorted(glob(os.path.join(RAW_DIR, "*.json"))):
+        if os.path.basename(path) in EXCLUDED_FILES:
+            print(f"  Skipped          {os.path.basename(path)} (leads for manual review, "
+                  "not part of the master list)")
+
+    if problems and not allow_partial:
+        print("\nERROR: The master list was NOT compiled because these sources are "
+              "missing or empty:", file=sys.stderr)
+        for p in problems:
+            print(f"  - {p}", file=sys.stderr)
+        print("\nFix the source(s) above and run again. To build an incomplete list on "
+              "purpose, run: python compile_master_list.py --allow-partial", file=sys.stderr)
+        sys.exit(1)
+
+    return all_entities, source_counts, problems
 
 
 def merge_into(existing, new_entity):
     """Merge a duplicate entity's metadata into the existing record."""
     new_source = new_entity.get("source_list", "")
-    if new_source and new_source not in existing["source_list"]:
-        existing["source_list"] = f"{existing['source_list']}; {new_source}"
+    existing_sources = [x.strip() for x in existing["source_list"].split(";")]
+    for src in (x.strip() for x in new_source.split(";")):
+        if src and src not in existing_sources:
+            existing_sources.append(src)
+    existing["source_list"] = "; ".join(existing_sources)
 
-    existing_akas = set(existing.get("aka") or [])
-    new_akas = set(new_entity.get("aka") or [])
-    existing["aka"] = sorted(existing_akas | new_akas)
+    # Keep every name. If the merged record used a different spelling, keep it
+    # as an alias so a search for either name still finds the entity.
+    names = set(existing.get("aka") or []) | set(new_entity.get("aka") or [])
+    other_name = new_entity.get("entity_name", "")
+    if other_name and other_name != existing.get("entity_name"):
+        names.add(other_name)
+    existing["aka"] = sorted(names)
 
-    # Keep earliest date_added
+    # Fill in a date_added if the existing record has none
     if new_entity.get("date_added") and not existing.get("date_added"):
         existing["date_added"] = new_entity["date_added"]
 
@@ -137,11 +209,59 @@ def deduplicate_exact(entities):
     return deduped
 
 
-def deduplicate_fuzzy(entities):
+# An acronym of 4 or more capital letters in parentheses, such as (CASC) or
+# (SMIC). Shorter ones such as (UK) or (USA) usually name a place, which makes
+# the record a different company, so they are not ignored.
+ACRONYM_IN_PARENS = re.compile(r"\(\s*[A-Z][A-Z0-9&\-]{3,15}\s*\)")
+
+
+def _sources(entity):
+    return {x.strip() for x in entity.get("source_list", "").split(";") if x.strip()}
+
+
+def _numbers(name):
+    return re.findall(r"\d+", name)
+
+
+def _words(name):
+    """Normalized words of a name, ignoring an acronym in parentheses, e.g. (CASC)."""
+    return set(normalize_name(ACRONYM_IN_PARENS.sub(" ", name)).split())
+
+
+def is_same_entity(a, b):
+    """
+    Safety checks applied after the fuzzy score passes FUZZY_THRESHOLD.
+      1. The two records come from different source lists. Each government
+         list already names each designation once, so two similar names on
+         the same list are two different designations.
+      2. Any numbers in the names are identical (701st vs 702nd Research
+         Institute, 32 vs 720 Repair Plant).
+      3. The names have the same words, apart from an acronym in parentheses
+         and small spelling differences (for example "Technologies" vs
+         "Technology"). An extra word such as a city ("Beijing") or a country
+         ("UK") means a different company.
+    """
+    if _sources(a) & _sources(b):
+        return False
+    name_a, name_b = a.get("entity_name", ""), b.get("entity_name", "")
+    if _numbers(name_a) != _numbers(name_b):
+        return False
+    words_a, words_b = _words(name_a), _words(name_b)
+    if words_a == words_b:
+        return True
+    if len(words_a) != len(words_b):
+        return False
+    only_a, only_b = sorted(words_a - words_b), sorted(words_b - words_a)
+    return all(fuzz.ratio(x, y) >= 90 for x, y in zip(only_a, only_b))
+
+
+def deduplicate_fuzzy(entities, merge_log=None):
     """
     Two-pass dedup:
       Pass 1: exact key match (fast)
-      Pass 2: rapidfuzz near-match within same country (catches name variants)
+      Pass 2: rapidfuzz near-match within the same country, then the safety
+              checks in is_same_entity()
+    Every fuzzy merge is listed in output/fuzzy_merges.csv for review.
     """
     # Pass 1
     deduped = deduplicate_exact(entities)
@@ -168,7 +288,16 @@ def deduplicate_fuzzy(entities):
                 if i2 in merged:
                     continue
                 score = fuzz.token_sort_ratio(norm_name, norm_name2)
-                if score >= FUZZY_THRESHOLD:
+                if score >= FUZZY_THRESHOLD and is_same_entity(deduped[i], deduped[i2]):
+                    if merge_log is not None:
+                        merge_log.append({
+                            "kept_name": deduped[i].get("entity_name", ""),
+                            "kept_source": deduped[i].get("source_list", ""),
+                            "merged_name": deduped[i2].get("entity_name", ""),
+                            "merged_source": deduped[i2].get("source_list", ""),
+                            "country": deduped[i].get("country", ""),
+                            "score": round(score, 1),
+                        })
                     merge_into(deduped[i], deduped[i2])
                     merged.add(i2)
                     fuzzy_merge_count += 1
@@ -178,9 +307,9 @@ def deduplicate_fuzzy(entities):
     return result
 
 
-def deduplicate(entities):
+def deduplicate(entities, merge_log=None):
     if FUZZY_AVAILABLE:
-        return deduplicate_fuzzy(entities)
+        return deduplicate_fuzzy(entities, merge_log)
     else:
         result = deduplicate_exact(entities)
         print(f"  After exact dedup: {len(result)}")
@@ -243,18 +372,31 @@ def compute_diff(current_entities, prior_path, compiled_date):
     return changes
 
 
-def compile_master_list(run_diff=False):
+def compile_master_list(run_diff=False, allow_partial=False):
     os.makedirs(OUT_DIR, exist_ok=True)
     today = date.today().strftime("%Y%m%d")
     compiled_date = date.today().isoformat()
 
     print("\n=== Loading raw source files ===")
-    all_entities, source_counts = load_all_raw()
+    all_entities, source_counts, problems = load_all_raw(allow_partial)
+    if problems:
+        # Mark incomplete builds in the file names so they cannot be mistaken for complete ones.
+        today = f"{today}_INCOMPLETE"
     print(f"\nTotal before dedup: {len(all_entities)}")
 
     print("\n=== Deduplicating ===")
-    deduped = deduplicate(all_entities)
+    merge_log = []
+    deduped = deduplicate(all_entities, merge_log)
     print(f"Final total:        {len(deduped)}")
+
+    # List every fuzzy merge so a person can check it
+    merges_path = os.path.join(OUT_DIR, f"fuzzy_merges_{today}.csv")
+    with open(merges_path, "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=["kept_name", "kept_source", "merged_name",
+                                               "merged_source", "country", "score"])
+        writer.writeheader()
+        writer.writerows(merge_log)
+    print(f"  Fuzzy merges listed in: {merges_path}")
 
     # Add compiled_date, normalize aka for CSV, add category label
     for e in deduped:
@@ -292,9 +434,13 @@ def compile_master_list(run_diff=False):
         f"Fuzzy dedup: {'enabled (rapidfuzz)' if FUZZY_AVAILABLE else 'disabled — install rapidfuzz'}",
         "",
         f"Total entities (deduplicated): {len(deduped)}",
+        f"Fuzzy merges: {len(merge_log)} (listed in fuzzy_merges_{today}.csv)",
         "",
         "By source (raw counts before dedup):",
     ]
+    if problems:
+        summary_lines[4:4] = ["*** INCOMPLETE BUILD (--allow-partial). Missing or empty sources: ***"] + \
+            [f"    - {p}" for p in problems] + [""]
     for src, count in sorted(source_counts.items()):
         flag = " *** 0 ENTITIES — FETCH MAY HAVE FAILED ***" if count == 0 else ""
         summary_lines.append(f"  {src}: {count}{flag}")
@@ -343,4 +489,5 @@ def compile_master_list(run_diff=False):
 
 if __name__ == "__main__":
     run_diff = "--diff" in sys.argv
-    compile_master_list(run_diff=run_diff)
+    allow_partial = "--allow-partial" in sys.argv
+    compile_master_list(run_diff=run_diff, allow_partial=allow_partial)

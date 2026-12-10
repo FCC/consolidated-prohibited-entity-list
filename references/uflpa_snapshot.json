@@ -1,0 +1,2118 @@
+{
+  "list": "DHS UFLPA Entity List",
+  "as_of": "2026-10-29",
+  "source": "Federal Register notice 91 FR 68159 (FR Doc. 2026-22094), Appendix 1, published 2026-10-29",
+  "source_url": "https://www.federalregister.gov/documents/2026/10/29/2026-22094/notice-regarding-the-uyghur-forced-labor-prevention-act-entity-list",
+  "dates_from": "https://www.dhs.gov/uflpa-entity-list (page last updated 2026-10-28)",
+  "verified_on": "2026-11-20",
+  "expected_count": 190,
+  "how_to_update": "When DHS publishes a new UFLPA Entity List notice, rebuild this file from its appendix and update as_of, source, source_url, verified_on and expected_count.",
+  "entities": [
+    {
+      "entity_name": "Baoding LYSZD Trade And Business Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2022-06-21",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(i), section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Hetian Haolin Hair Accessories Co. Ltd.",
+      "aka": [
+        "Hotan Haolin Hair Accessories",
+        "Hollin Hair Accessories"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2022-06-21",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(i), section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Hetian Taida Apparel Co., Ltd",
+      "aka": [
+        "Hetian TEDA Garment"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2022-06-21",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(i), section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Hoshine Silicon Industry (Shanshan) Co., Ltd",
+      "aka": [
+        "Hesheng Silicon Industry (Shanshan) Co."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2022-06-21",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(i), section 2(d)(2)(B)(v). The listing also covers the entity's subsidiaries or subordinate and affiliated entities. Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Daqo New Energy, Co. Ltd",
+      "aka": [
+        "Xinjiang Great New Energy Co., Ltd.",
+        "Xinjiang Daxin Energy Co., Ltd.",
+        "Xinjiang Daqin Energy Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2022-06-21",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(i), section 2(d)(2)(B)(v). Effective dates by sub-list: 2022-06-21, 2024-11-25. Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang East Hope Nonferrous Metals Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(i). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Goens Energy Technology Co., Ltd.",
+      "aka": [
+        "Xinjiang GCL New Energy Material Technology Co., Ltd.",
+        "Xinjiang GCL New Energy Materials Technology Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(i). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Junggar Cotton and Linen Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2022-06-21",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(i), section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Production and Construction Corps",
+      "aka": [
+        "XPCC",
+        "Xinjiang Corps",
+        "Bingtuan"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2022-06-21",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(i), section 2(d)(2)(B)(ii), section 2(d)(2)(B)(v). The listing also covers the entity's subsidiaries or subordinate and affiliated entities. Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Aksu Huafu Color Spinning Co., Ltd.",
+      "aka": [
+        "Aksu Huafu Textiles Co., Ltd.",
+        "Akesu Huafu",
+        "Aksu Huafu Dyed Melange Yarn",
+        "Akesu Huafu Melange Yarn Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii), section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Anhui Xinya New Materials Co., Ltd.",
+      "aka": [
+        "Chaohu Youngor Color Spinning Technology Co., Ltd.",
+        "Chaohu Xinya Color Spinning Technology Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2023-12-11",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Baowu Group Xinjiang Bayi Iron and Steel Co., Ltd.",
+      "aka": [
+        "Xinjiang Bayi Iron and Steel Co. Ltd.",
+        "Baosteel Group Xinjiang Bayi Iron and Steel Co., Ltd.",
+        "Bayi Iron and Steel"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-10-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "BGI Genomics Co., Ltd.",
+      "aka": [
+        "BGI Genomics"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-10-29",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii), section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Camel Group Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2023-08-02",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Changhong Meiling Co., Ltd.",
+      "aka": [
+        "Hefei Meiling Co., Ltd.",
+        "Hefei Meiling Group Holdings Limited"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-10-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "COFCO Sugar Holdings Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2023-12-11",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Dongguan Oasis Shoes Co., Ltd.",
+      "aka": [
+        "Dongguan Oasis Shoe Industry Co. Ltd.",
+        "Dongguan Luzhou Shoes Co., Ltd.",
+        "Dongguan Lvzhou Shoes Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-06-12",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Geehy Semiconductor Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2023-06-12",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Hefei Bitland Information Technology Co., Ltd.",
+      "aka": [
+        "Anhui Hefei Baolongda Information Technology",
+        "Hefei Baolongda Information Technology Co., Ltd.",
+        "Hefei Bitland Optoelectronic Technology Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2022-06-21",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii), section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Kashgar Construction Engineering (Group) Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-08-09",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "KTK Group",
+      "aka": [
+        "Jiangsu Jinchuang Group",
+        "Jiangsu Jinchuang Holding Group",
+        "KTK Holding"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2022-06-21",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Kuitun Yadasi Textile Co., Ltd.",
+      "aka": [
+        "Kuitun Yadaxi Textile Co., Ltd.",
+        "Xinjiang Tianmian Foundation Textile Co., Ltd.",
+        "Xinjiang Tianhong Jiye Textile Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Lop County Hair Product Industrial Park",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2022-06-21",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii), section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Lop County Meixin Hair Products Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2022-06-21",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii), section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "MGI Tech Co., Ltd.",
+      "aka": [
+        "MGI"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-10-29",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Nanjing Synergy Textiles Co., Ltd.",
+      "aka": [
+        "Nanjing Xinyi Cotton Textile Printing and Dyeing",
+        "Nanjing Xinyi Cotton Textile"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2022-06-21",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Ninestar Corporation",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2023-06-12",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "No. 4 Vocation Skills Education Training Center",
+      "aka": [
+        "VSETC"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2022-06-21",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii), section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Shandong Meijia Group Co., Ltd.",
+      "aka": [
+        "Rizhao Meijia Group"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-06-12",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Shenzhen BGI Technology Co., Ltd.",
+      "aka": [
+        "BGI Group",
+        "BGI Holdings"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-10-29",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii), section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Sichuan Jingweida Technology Group Co., Ltd.",
+      "aka": [
+        "Sichuan Mianyang Jingweida Technology Co., Ltd.",
+        "JWD Technology",
+        "Mianyang High-tech Zone Jingweida Technology Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2023-12-11",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Tanyuan Technology Co. Ltd.",
+      "aka": [
+        "Carbon Yuan Technology",
+        "Changzhou Carbon Yuan Technology Development",
+        "Carbon Element Technology",
+        "Jiangsu Carbon Element Technology",
+        "Tanyuan Technology Development"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2022-06-21",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Western Gold Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Western Gold Hami Gold Mine Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Western Gold Karamay Hatu Gold Mine Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Communications Construction Group Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Energy (Group) Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Energy (Group) Real Estate Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Habahe Ashele Copper Co., Ltd.",
+      "aka": [
+        "Ashele Copper"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-08-09",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii), section 2(d)(2)(B)(v). Effective dates by sub-list: 2024-08-09, 2025-01-15. Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Jinbao Mining Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Nonferrous Metals Industry Group Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Nuziline Bio-Pharmaceutical Co., Ltd.",
+      "aka": [
+        "Xinjiang Xinziyuan Biopharmaceutical Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii), section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Shenhuo Coal and Electricity Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-06-12",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Tengxiang Magnesium Products Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-08-09",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii), section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Tianshan Wool Textile Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2023-09-27",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Tianyun Organic Agriculture Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii), section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Zhonghe Co., Ltd.",
+      "aka": [
+        "Xinjiang Joinworld Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Zhongtai Chemical Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2023-06-12",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Zhongtai Group Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2023-09-27",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Zijin Zinc Industry Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii), section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Zhengzhou Synear Food Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Zhuhai Apex Microelectronics Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2023-06-12",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Zhuhai G&G Digital Technology Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2023-06-12",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Zhuhai Ninestar Information Technology Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2023-06-12",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Zhuhai Ninestar Management Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2023-06-12",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Zhuhai Pantum Electronics Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2023-06-12",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Zhuhai Pu-Tech Industrial Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2023-06-12",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Zhuhai Seine Printing Technology Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2023-06-12",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(ii). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Aksu Biaoxin Fiber Co., Ltd.",
+      "aka": [
+        "Aksu Shangheng Fiber Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Aksu Aodu Sugar Industry Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Alar Nanjiang Carbon New Material Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Anhui Yaozhiyuan Biotechnology Development Co., Ltd.",
+      "aka": [
+        "Anhui Yaozhiyuan Chinese Herbal Medicine Co., Ltd.",
+        "Anhui Yaozhiyuan Chinese Medicinal Materials Co., Ltd.",
+        "Anhui Yaozhiyuan Biological Technology Development Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Annan Canned Food Co., Ltd.",
+      "aka": [
+        "Nanling County Annan Canned Food Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Awati Huafu Textile Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Baiyin Nonferrous Group Co., Ltd.",
+      "aka": [
+        "Baiyin Nonferrous",
+        "BNMC",
+        "Baiyin Nonferrous Metals Company"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Baoji Jucheng Titanium Industry Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Baotou Meike Silicon Energy Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Binzhou Chinatex Yintai Industrial Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Century Sunshine Group Holdings, Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-08-09",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Chacha Food Company, Limited",
+      "aka": [
+        "Chacha Food Co., Ltd.",
+        "Qia Qia Food",
+        "Chia Chia Food Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Chalkis Health Industry Co., Ltd.",
+      "aka": [
+        "Xinjiang Chalkis Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Changji Esquel Textile Co., Ltd.",
+      "aka": [
+        "Changji Yida Textile Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-01",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Changzhou Guanghui Food Ingredients Co., Ltd.",
+      "aka": [
+        "GSweet",
+        "Changzhou Guanghui Food Additive Co., Ltd.",
+        "Changzhou Guanghui Food Technology Co., Ltd.",
+        "Changzhou Guanghui Biotechnology Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-10-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Chenguang Biotech Group Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2023-08-02",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Chenguang Biotechnology Group Yanqi Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2023-08-02",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "China Cotton Group Henan Logistics Park Co., Ltd., Xinye Branch",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "China Cotton Group Nangong Hongtai Cotton Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "China Cotton Group Shandong Logistics Park Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "China Cotton Group Xinjiang Cotton Co.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Dalian Sunspeed Foods Co., Ltd.",
+      "aka": [
+        "Dalian Shengchi International Trade Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Donghai JA Solar Technology Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Esquel Group",
+      "aka": [
+        "Esquel China Holdings Limited"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-01",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Fujian Minlong Warehousing Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Fujian Septwolves Industry Co., Ltd.",
+      "aka": [
+        "Septwolves"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Gansu Yasheng International Trading Co., Ltd.",
+      "aka": [
+        "Gansu Yasheng International Trade Co., Ltd.",
+        "Yasheng International Trade",
+        "Gansu Yasheng International Trade Group Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Guangdong Esquel Textile Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-01",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Guangxi Kelun Pharmaceutical Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Hangzhou Union Biotechnology Co., Ltd.",
+      "aka": [
+        "Hangzhou Youer Biotechnology Co., Ltd.",
+        "Youer Biotech",
+        "Union Biotech"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Hebei Suguo International Trade Co., Ltd.",
+      "aka": [
+        "Suguo International"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Hebei Tomato Industry Co., Ltd.",
+      "aka": [
+        "Hebei Temeite Industrial Group Co., Ltd.",
+        "Hebei Temeite International Trade Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Henan Guorong Electronic Technology Co., Ltd.",
+      "aka": [
+        "Goroe",
+        "Guorong Shares"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Henan Tongzhou Cotton Industry Co. Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Henan Yumian Group Industrial Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Henan Yumian Logistics Co., Ltd.",
+      "aka": [
+        "841 Cotton Transfer Warehouse"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Hengshui Cotton and Linen Corporation Reserve Library",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Heze Cotton and Linen Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Heze Cotton and Linen Economic and Trade Development Corporation",
+      "aka": [
+        "Heze Cotton and Linen Trading Development General Company"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Hongyuan Green Energy Co., Ltd.",
+      "aka": [
+        "HY Solar",
+        "Hoyuan Green Energy Co. Ltd.",
+        "Wuxi Shangji CNC Co., Ltd.",
+        "Wuxi Shangji Automation Co., Ltd.",
+        "Wuxi Shangji Grinding Machine Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Hongyuan New Materials (Baotou) Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Huafu Fashion Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Huangmei Xiaochi Yinfeng Cotton",
+      "aka": [
+        "Hubei Provincial Cotton Corporation's Xiaochi Transfer Reserve"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Hubei Jingtian Cotton Industry Group Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Hubei Qirun Investment Development Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Hubei Yinfeng Cotton Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Hubei Yinfeng Warehousing and Logistics Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Hunan Aihua Group Co., Ltd.",
+      "aka": [
+        "Aihua Group",
+        "AiSHi"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Hunan Nanmo Biotechnology Co., Ltd.",
+      "aka": [
+        "Hunan Nanmomo Technology Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Huyanghe Huafu Hongsheng Cotton Industry Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Inner Mongolia Qileyuan Food Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Inner Mongolia Xuanda Food Co., Ltd.",
+      "aka": [
+        "Xuanda Food",
+        "Wuyuan County Xuanda Cereals, Oils and Foods Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Jiangsu Meike Solar Technology Co., Ltd.",
+      "aka": [
+        "Meike Co.",
+        "Jiangsu Gaozhao New Energy Development Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Jiangsu Tiangong Technology Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Jiangsu Yinhai Nongjiale Storage Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Jiangsu Yinlong Warehousing and Logistics Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Jiangyin Lianyun Co. Ltd.",
+      "aka": [
+        "Jiangyin Intermodal Transport Co.",
+        "Jiangyin United Transport Co."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Jiangyin Xiefeng Cotton and Linen Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Jiangyin Xinren Aluminum Foil Technology Co., Ltd.",
+      "aka": [
+        "Xinren Aluminum Foil"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Jiangyin Xinren Aluminum Technology Co., Ltd.",
+      "aka": [
+        "Xinren Aluminum"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Jinan Haihong International Trade Co., Ltd.",
+      "aka": [
+        "Jinan Haifang Trading Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Jining Pengjie Trading Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Junan Jinsheng Import & Export Co., Ltd.",
+      "aka": [
+        "Junan County Jinsheng Import and Export Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Juye Cotton and Linen Station of the Heze Cotton and Linen Corporation",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Kashgar Aodu Sugar Industry Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Kashgar Jiangguoguo Agricultural Technology Co., Ltd.",
+      "aka": [
+        "Jiangguoguo"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Kingherbs Limited",
+      "aka": [
+        "Changsha Jincao Biotechnology Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Kuche Zongheng Cotton Industry Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Kuitun Jinfu Textile Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Lanxi Huachu Logistics Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Linxi County Fangpei Cotton Buying and Selling Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Nanjing Lilai Pharmaceutical Technology Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Nanyang Hongmian Logistics Co., Ltd.",
+      "aka": [
+        "Nanyang Red Cotton Logistics Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Ningbo Huafu Donghao Industrial Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Ninghai Huafu Textile Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Qingdao Vital Nutraceutical Ingredients BioScience Co., Ltd.",
+      "aka": [
+        "Qingdao Weiyikang Biotechnology Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Rare Earth Magnesium Technology Group Holdings, Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-08-09",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "SDIC Xinjiang Lithium Industry Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "SDIC Xinjiang Luobupo Potash Co., Ltd.",
+      "aka": [
+        "SDIC Xinjiang Lop Nur Potash Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Shandong Gold Mining Co., Ltd.",
+      "aka": [
+        "Shandong Gold"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Shandong Gold Smelting Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Shandong Weiqiao Pioneering Group Co., Ltd.",
+      "aka": [
+        "Shandong Weiqiao Chuangye Group Co., Ltd.",
+        "Shandong Weiqiao Venture Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Shandong Weiqiao Textile Technology Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Shanghai JUMP Machinery & Technology Co., Ltd.",
+      "aka": [
+        "Shanghai Jiapai Machinery Technology Co., Ltd.",
+        "Shanghai Chituma Food Machinery Technology Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Shaya Yinhua Cotton Industry Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Shihezi Huafu Hongfeng Cotton Industry Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Shihezi Huafu Hongsheng Cotton Industry Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Shihezi Standard Fiber Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Shihezi Xinren Battery Aluminum Foil Technology Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Shuangliang Silicon Materials (Baotou) Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Sichuan Yuan'an Pharmaceutical Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Taiyuan Weishan International Economic Business Co., Ltd.",
+      "aka": [
+        "Taiyuan Weishan International Trade Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "TBEA Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Tefeng Pharmaceutical Co., Ltd.",
+      "aka": [
+        "Tefeng Pharmaceutical",
+        "Tefeng Health Technology Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Tianshan Aluminum Group Co., Ltd.",
+      "aka": [
+        "Shimge Pump Industry Group Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "The TNN Development Limited",
+      "aka": [
+        "Dehui (Dalian) International Trade Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Tianjin Dunhe International Trade Co., Ltd.",
+      "aka": [
+        "Dunhe Foods"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Tianjin Kunyu International Co., Ltd.",
+      "aka": [
+        "China Kunyu Industrial Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Tianjin Tianwei Food Co., Ltd.",
+      "aka": [
+        "Tianjin Sanhe Fruit and Vegetable Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Turpan Esquel Textile Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-01",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Weifang Alice Food Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Wugang Zhongchang Logistics Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Baiyin Mining Development Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Biochemical Pharmaceutical Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Cotton Industry Group Jiashi Cotton Industry Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Cotton Industry Group Yuepu Lake Cotton Industry Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Huafu Color Spinning Group Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Huafu Cotton Industry Group Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Huafu Hengfeng Cotton Industry Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Huafu Hongfeng Agricultural Development Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Huafu Textile Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Huashidan Pharmaceutical Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Jinchuan Mining Industry Co., Ltd.",
+      "aka": [
+        "Xinjiang Jinchuan Company"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Liufu Textile Industrial Park Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Production and Construction Corps Eighth Division Tianshan Aluminum Co., Ltd.",
+      "aka": [
+        "Tian Aluminum Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Shengfu Cotton Industry Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Tefeng Pharmaceutical Industry Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Tianchi Energy Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Tianfu Cotton Supply Chain Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Tianhong Xinba Cotton Industry Co., Ltd.",
+      "aka": [
+        "Xinjiang Tianhong New Eight Cotton Industry Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Tianhongji Technology Co., Ltd.",
+      "aka": [
+        "Xinjiang Tianhongji Silicon Industry Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Tianshan Snow Lotus Pharmaceutical Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Tianshan Yingda Carbon Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Tianzhan New Material Technology Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Yinlong Agricultural International Cooperation Co.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-05-17",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Zefu Cotton Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Xinjiang Zijin Nonferrous Metals Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Yili Chuanning Biotechnology Co., Ltd.",
+      "aka": [
+        "Twinings Bio",
+        "CN BIO"
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2026-08-03",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Yili Zhuowan Garment Manufacturing Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2022-06-21",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Zhangzhou Hang Fat Import & Export Co., Ltd.",
+      "aka": [
+        "Zhangzhou Hengfa Import and Export Co., Ltd."
+      ],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2024-11-25",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Zhejiang Weixin Trading Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    },
+    {
+      "entity_name": "Zijin Mining Group Co., Ltd.",
+      "aka": [],
+      "country": "CN",
+      "source_list": "DHS UFLPA Entity List",
+      "list_category": 2,
+      "date_added": "2025-01-15",
+      "federal_register_cite": "91 FR 68159 (FR Doc. 2026-22094)",
+      "notes": "UFLPA Entity List, section 2(d)(2)(B)(v). Uyghur Forced Labor Prevention Act, 19 U.S.C. 4681 note."
+    }
+  ]
+}

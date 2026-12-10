@@ -1,0 +1,2082 @@
+[
+  {
+    "entity_name": "Semiconductor Manufacturing International Corporation",
+    "aka": [
+      "SMIC"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2023 § 5949",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 117-263",
+    "notes": "Explicitly named in § 5949 as a covered semiconductor producer. Prohibition effective December 23, 2027."
+  },
+  {
+    "entity_name": "ChangXin Memory Technologies, Inc.",
+    "aka": [
+      "CXMT"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2023 § 5949",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 117-263",
+    "notes": "Explicitly named in § 5949 as a covered semiconductor producer. Prohibition effective December 23, 2027."
+  },
+  {
+    "entity_name": "Yangtze Memory Technologies Corp.",
+    "aka": [
+      "YMTC"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2023 § 5949",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 117-263",
+    "notes": "Explicitly named in § 5949 as a covered semiconductor producer. Prohibition effective December 23, 2027."
+  },
+  {
+    "entity_name": "360 Security Technology, Inc.",
+    "aka": [
+      "Qihoo 360"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Aerospace CH UAV Co., Ltd.",
+    "aka": [
+      "CH UAV"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Aerosun Corporation",
+    "aka": [
+      "Aerosun"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Alibaba Group Holding Limited",
+    "aka": [
+      "Alibaba"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Autel Intelligent Technology Corp., Ltd.",
+    "aka": [
+      "Autel Technology"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Autel Robotics Co., Ltd.",
+    "aka": [
+      "Autel Robotics"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Aviation Industry Corporation of China, Ltd.",
+    "aka": [
+      "AVIC"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Align Aerospace LLC",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Aviation Industry Corporation of China, Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Avicopter PLC",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Aviation Industry Corporation of China, Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "AVIC Aerospace Systems Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Aviation Industry Corporation of China, Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "AVIC Airborne Systems Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Aviation Industry Corporation of China, Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "AVIC Asset Management Corporation Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Aviation Industry Corporation of China, Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "AVIC Aviation High-Technology Company Limited",
+    "aka": [
+      "AVIC Aviation Hi-Tech"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Aviation Industry Corporation of China, Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "AVIC Chengdu Aircraft Co., Ltd.",
+    "aka": [
+      "ZEMIC"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Aviation Industry Corporation of China, Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "AVIC Electromechanical Systems Co. Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Aviation Industry Corporation of China, Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "AVIC Heavy Machinery Company Limited",
+    "aka": [
+      "AVIC Heavy Machinery"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Aviation Industry Corporation of China, Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "AVIC JONHON Optronic Technology Co., Ltd.",
+    "aka": [
+      "AVIC Jonhon"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Aviation Industry Corporation of China, Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "AVIC Shenyang Aircraft Company Limited",
+    "aka": [
+      "AVIC Shenyang"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Aviation Industry Corporation of China, Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "AVIC Xi'an Aircraft Industry Group Company Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Aviation Industry Corporation of China, Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Changhe Aircraft Industries (Group) Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Aviation Industry Corporation of China, Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Cirrus Design Corporation",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Aviation Industry Corporation of China, Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Continental Aerospace Technologies, Inc.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Aviation Industry Corporation of China, Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Jiangxi Hongdu Aviation Industry Co., Ltd.",
+    "aka": [
+      "Hongdu Aviation"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Aviation Industry Corporation of China, Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Shenyang Aircraft Design Institute",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Aviation Industry Corporation of China, Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Baicells Technologies Co., Ltd.",
+    "aka": [
+      "Baicells"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Baidu, Inc.",
+    "aka": [
+      "Baidu"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Beijing Zhidao Chuangyu Information Technology Co., Ltd.",
+    "aka": [
+      "Knownsec"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "BGI Group",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "BGI Americas Corporation",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of BGI Group; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "BGI Genomics Co., Ltd.",
+    "aka": [
+      "BGI"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of BGI Group; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Complete Genomics, Inc.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of BGI Group; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Forensic Genomics International",
+    "aka": [
+      "FGI"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of BGI Group; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "GBI Diagnostics, Inc.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of BGI Group; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Innomics, Inc.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of BGI Group; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "STomics Americas, Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of BGI Group; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "BOE Technology Group Co., Ltd.",
+    "aka": [
+      "BOE"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "BYD Company Limited",
+    "aka": [
+      "BYD"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "CALB Group Co., Ltd.",
+    "aka": [
+      "CALB"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "CETC Cyberspace Security Technology Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "CETC Digital Technology Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "CETC Potevio Science & Technology Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "ChangXin Memory Technologies, Inc.",
+    "aka": [
+      "CXMT"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Chengdu JOUAV Automation Tech Co., Ltd.",
+    "aka": [
+      "JOUAV"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Chengdu Mengsheng Electronic Technology Co., Ltd.",
+    "aka": [
+      "M&S Electronics"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Aerospace Science and Industry Corporation Limited",
+    "aka": [
+      "CASIC"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Addisino Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Aerospace Science and Industry Corporation Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Aerospace Precision Products Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Aerospace Science and Industry Corporation Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Aisino Corporation",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Aerospace Science and Industry Corporation Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Aerospace Automotive Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Aerospace Science and Industry Corporation Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Cargo Airlines Co., Ltd.",
+    "aka": [
+      "CCA"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Communications Construction Group (Limited)",
+    "aka": [
+      "CCCG"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "CCCC Design and Consulting Group Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Communications Construction Group (Limited); designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "CCCC First Harbor Engineering Bureau Co. Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Communications Construction Group (Limited); designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "CCCC Second Navigation Engineering Bureau Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Communications Construction Group (Limited); designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "CCCC Third Navigation Engineering Bureau Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Communications Construction Group (Limited); designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Airport Construction Group Corporation",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Communications Construction Group (Limited); designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Communications Construction (USA) Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Communications Construction Group (Limited); designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Communications Construction Company Limited",
+    "aka": [
+      "CCCC"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Communications Construction Group (Limited); designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Transportation Materials Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Communications Construction Group (Limited); designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "John Holland Group Pty Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Communications Construction Group (Limited); designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "John Holland Services Pty Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Communications Construction Group (Limited); designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Shanghai Zhenhua Shipping Co. Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Communications Construction Group (Limited); designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "ZPMC North America, Inc.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Communications Construction Group (Limited); designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Construction Technology Co. Ltd.",
+    "aka": [
+      "CCTC"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China COSCO SHIPPING Corporation Limited",
+    "aka": [
+      "COSCO SHIPPING"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Ocean Shipping Company Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China COSCO SHIPPING Corporation Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "COSCO SHIPPING (North America) Inc.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China COSCO SHIPPING Corporation Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "COSCO SHIPPING Logistics Supply Chain Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China COSCO SHIPPING Corporation Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Shanghai Ship and Shipping Research",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China COSCO SHIPPING Corporation Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Electronics Corporation",
+    "aka": [
+      "CEC"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Information Security Research Institute",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Electronics Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "IRICO Group Company, Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Electronics Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Shenzhen CEC Blue Ocean Holdings Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Electronics Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "The 6th Research Institute of CEC",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Electronics Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Electronics Technology Group Corporation",
+    "aka": [
+      "CETC"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "14th Research Institute of CETC",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Electronics Technology Group Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "15th Research Institute of CETC",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Electronics Technology Group Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "CETC Research Institute 32",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Electronics Technology Group Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China General Nuclear Power Corporation",
+    "aka": [
+      "CGN"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China International Marine Containers (Group) Co., Ltd.",
+    "aka": [
+      "CIMC"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Mobile Communications Group Co., Ltd.",
+    "aka": [
+      "China Mobile Comm"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Aspire Technologies (Shenzhen) Limited",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Mobile Communications Group Co., Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Mobile Hong Kong (BVI) Limited",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Mobile Communications Group Co., Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Mobile Limited",
+    "aka": [
+      "China Mobile"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Mobile Communications Group Co., Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China National Chemical Corporation Ltd.",
+    "aka": [
+      "ChemChina"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China National Chemical Engineering Group Corporation",
+    "aka": [
+      "CNCEC"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China National Nuclear Corporation",
+    "aka": [
+      "CNNC"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China National Offshore Oil Corporation",
+    "aka": [
+      "CNOOC"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China BlueChemical Limited",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China National Offshore Oil Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China North Industries Group Corporation Limited",
+    "aka": [
+      "Norinco Group"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China North Chemical Research Academy Group Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China North Industries Group Corporation Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Chinese Academy of Ordnance Science",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China North Industries Group Corporation Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Harbin First Machinery Group Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China North Industries Group Corporation Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Inner Mongolia First Machinery Group Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China North Industries Group Corporation Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Kiekert USA Inc.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China North Industries Group Corporation Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Merit Automotive Electronics Systems S.L.U",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China North Industries Group Corporation Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "North Petroleum International Company Limited",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China North Industries Group Corporation Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Yunnan Yuanjin Optical Instrument Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China North Industries Group Corporation Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China South Industries Group Corporation",
+    "aka": [
+      "CSGC"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Baoding Tianwei Baobian Electric Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China South Industries Group Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Beijing Beiji Mechanical and Electrical Industry Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China South Industries Group Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Changan US R&D Center, Inc.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China South Industries Group Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China South Industries Group Corporation No. 59 Research Institute Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China South Industries Group Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Heilongjiang Northern Tools Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China South Industries Group Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Sichuan Jian'an Industry Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China South Industries Group Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China SpaceSat Co., Ltd.",
+    "aka": [
+      "China SpaceSat"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Aerospace Star Space Technology Application Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China SpaceSat Co., Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Oriental Blue Sky Titanium Technology Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China SpaceSat Co., Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Xi'an Aerospace Tianhua Data Technology Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China SpaceSat Co., Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China State Construction Engineering Corporation Limited",
+    "aka": [
+      "CSCEC"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Construction America, Inc.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China State Construction Engineering Corporation Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China State Shipbuilding Corporation Limited",
+    "aka": [
+      "CSSC"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Shipbuilding Trading Co., Ltd.",
+    "aka": [
+      "CSTC"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China State Shipbuilding Corporation Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Telecom Group Co., Ltd.",
+    "aka": [
+      "China Telecom"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Telecom Corporation Limited",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Telecom Group Co., Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Telecom Satellite Communications Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Telecom Group Co., Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "New Guomai Digital Culture Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Telecom Group Co., Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Tianyi Cloud Technology Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Telecom Group Co., Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Zhongjie Communications Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China Telecom Group Co., Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Three Gorges Corporation",
+    "aka": [
+      "CTG"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China United Network Communications Group Co., Ltd.",
+    "aka": [
+      "China Unicom"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Beijing Telecom Planning and Designing Institute Company Limited",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China United Network Communications Group Co., Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Unicom (BVI) Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China United Network Communications Group Co., Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Unicom (Hong Kong) Limited",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China United Network Communications Group Co., Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China Unicom Group Corporation (BVI) Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China United Network Communications Group Co., Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China United Network Communications Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of China United Network Communications Group Co., Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "CloudWalk Technology Co., Ltd.",
+    "aka": [
+      "CloudWalk"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Commercial Aircraft Corporation of China Limited",
+    "aka": [
+      "COMAC"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Beijing Aeronautical Science & Technology Research Institute",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Commercial Aircraft Corporation of China Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "COMAC America Corporation",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Commercial Aircraft Corporation of China Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Shanghai Aircraft Design and Research Institute",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Commercial Aircraft Corporation of China Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Shanghai Aircraft Manufacturing Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Commercial Aircraft Corporation of China Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Contemporary Amperex Technology Co., Ltd.",
+    "aka": [
+      "CATL"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "CRRC Corporation Limited",
+    "aka": [
+      "CRRC"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "CSSC Offshore & Marine Engineering (Group) Company Limited",
+    "aka": [
+      "COMEC"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Guangzhou Wenchuan Heavy Industry Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of CSSC Offshore & Marine Engineering (Group) Company Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Huacheng (Tianjin) Ship Leasing Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of CSSC Offshore & Marine Engineering (Group) Company Limited; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Dawning Information Industry Co., Ltd.",
+    "aka": [
+      "Sugon"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "EVE Energy Co., Ltd.",
+    "aka": [
+      "EVE Energy"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Global Tone Communication Technology Co., Ltd.",
+    "aka": [
+      "GTCOM"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "GTCOM Technology Corporation",
+    "aka": [
+      "GTCOM-US"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Global Tone Communication Technology Co., Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Guizhou Aviation Technical Development Co., Ltd.",
+    "aka": [
+      "Guizhou Aviation Tech"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Hangzhou Hikvision Digital Technology Co., Ltd.",
+    "aka": [
+      "Hikvision"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Hangzhou Yushu Technology Co., Ltd.",
+    "aka": [
+      "Unitree"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Hesai Group",
+    "aka": [
+      "Hesai Technology Co., Ltd."
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Huawei Investment & Holding Co., Ltd.",
+    "aka": [
+      "Huawei Holding"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Huawei Technologies Co., Ltd.",
+    "aka": [
+      "Huawei"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Huawei Investment & Holding Co., Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Inspur Group Co., Ltd.",
+    "aka": [
+      "Inspur"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "JA Solar Technology Co., Ltd.",
+    "aka": [
+      "JA Solar"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "MGI Tech Co., Ltd.",
+    "aka": [
+      "MGI"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "NetPosa Technologies, Ltd.",
+    "aka": [
+      "NetPosa"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "NIO, Inc.",
+    "aka": [
+      "NIO"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Novogene Company Limited",
+    "aka": [
+      "Novogene"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Origincell Technology Co., Ltd.",
+    "aka": [
+      "Origincell"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Phenix Optical Company Limited",
+    "aka": [
+      "Phoenix Optics Company Limited"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Quectel Wireless Solutions Co., Ltd.",
+    "aka": [
+      "Quectel"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "RoboSense Technology Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "SDIC Intelligence (Xiamen) Information Co., Ltd.",
+    "aka": [
+      "SDIC Intelligence"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Beijing Meiya Hongshu Technology Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of SDIC Intelligence (Xiamen) Information Co., Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Xiamen Meiya Zhongmin Electronic Technology Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of SDIC Intelligence (Xiamen) Information Co., Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Semiconductor Manufacturing International Corporation",
+    "aka": [
+      "SMIC"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Better Way Enterprises Limited",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Semiconductor Manufacturing International Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "China IC Capital Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Semiconductor Manufacturing International Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Magnificent Tower Limited",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Semiconductor Manufacturing International Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Semiconductor Manufacturing International (Beijing) Corporation",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Semiconductor Manufacturing International Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Semiconductor Manufacturing International (Shenzhen) Corporation",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Semiconductor Manufacturing International Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Semiconductor Manufacturing International (Tianjin) Corporation",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Semiconductor Manufacturing International Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Semiconductor Manufacturing North China (Beijing) Corporation",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Semiconductor Manufacturing International Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Semiconductor Manufacturing South China Corporation",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Semiconductor Manufacturing International Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "SilTech Semiconductor Corporation",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Semiconductor Manufacturing International Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "SMIC Holdings Limited",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Semiconductor Manufacturing International Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "SMIC Semiconductor Manufacturing (Shanghai) Co., Ltd",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Semiconductor Manufacturing International Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "SMIC, Americas",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Semiconductor Manufacturing International Corporation; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "SenseTime Group, Inc.",
+    "aka": [
+      "SenseTime"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Shanghai Yitu Network Technology Co., Ltd.",
+    "aka": [
+      "Yitu"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Shenzhen DJI Technology Co., Ltd.",
+    "aka": [
+      "DJI"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Shenzhen Dajiang Baiwang Technology Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Shenzhen DJI Technology Co., Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Sinotrans & CSC Holdings Co., Ltd.",
+    "aka": [
+      "Sinotrans"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Tencent Holdings Limited",
+    "aka": [
+      "Tencent"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Tianma Microelectronics Co., Ltd.",
+    "aka": [
+      "Tianma"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "TP-Link Technologies Co., Ltd.",
+    "aka": [
+      "TP-Link"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Trina Solar Co., Ltd.",
+    "aka": [
+      "Trina Solar"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Wuhan Geosun Navigation Technology Co., Ltd.",
+    "aka": [
+      "Geosun"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Yangtze Memory Technologies Co., Ltd.",
+    "aka": [
+      "YMTC"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Zhejiang Dahua Technology Co., Ltd.",
+    "aka": [
+      "Dahua"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Chengdu Dahua Wisdom Information Technology Co., Ltd.",
+    "aka": [],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Subsidiary of Zhejiang Dahua Technology Co., Ltd.; designated on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  },
+  {
+    "entity_name": "Zhongji Innolight Co., Ltd.",
+    "aka": [
+      "Innolight"
+    ],
+    "country": "China",
+    "source_list": "NDAA FY2021 § 1260H",
+    "list_category": 2,
+    "date_added": null,
+    "federal_register_cite": "Pub. L. 116-283; 91 FR 35189",
+    "notes": "Designated Chinese military company on the DoD Section 1260H List (update published 2026-06-10, 91 FR 35189)."
+  }
+]

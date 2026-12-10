@@ -7,6 +7,7 @@ Outputs: output/raw/bis_entity_list.json, output/raw/bis_meu_list.json
 """
 
 import json
+import sys
 import os
 import re
 import requests
@@ -40,17 +41,33 @@ def sanitize_text(value, max_length=1000):
     """
     if not isinstance(value, str):
         return ""
+    # Decode any HTML entities first (for example "&#x27;" back to an apostrophe),
+    # then remove any tags. The output is JSON and CSV, not a web page, so
+    # names must keep their real characters to match other lists.
+    value = html.unescape(value)
+    value = re.sub(r"<[^>]*>", "", value)
     # Strip control characters (keep printable + tab)
     value = re.sub(r"[\x00-\x08\x0b-\x1f\x7f]", "", value)
-    value = html.escape(value, quote=True)
     return value.strip()[:max_length]
 
 
-def extract_country(addresses_str):
-    """Pull the first 2-letter country code found at the end of an address segment."""
-    if not addresses_str:
+def extract_country(addresses):
+    """
+    Return the 2-letter country code of the first address that has one.
+    The CSL download gives addresses as a list of objects such as
+    {"address": ..., "city": ..., "country": "CN"}; older formats used a
+    semicolon-separated string ending in a country code.
+    """
+    if not addresses:
         return ""
-    for segment in str(addresses_str).split(";"):
+    if isinstance(addresses, list):
+        for a in addresses:
+            if isinstance(a, dict):
+                code = sanitize_text(a.get("country") or "").upper()
+                if re.fullmatch(r"[A-Z]{2}", code):
+                    return code
+        return ""
+    for segment in str(addresses).split(";"):
         m = re.search(r",\s*([A-Z]{2})\s*$", segment.strip())
         if m:
             return m.group(1)
@@ -67,8 +84,6 @@ def parse_record(item, source_list, list_category):
     else:
         aka = [sanitize_text(a) for a in str(aka_raw).split(";") if sanitize_text(a)]
     addresses = item.get("addresses") or ""
-    if isinstance(addresses, list):
-        addresses = "; ".join(sanitize_text(str(a)) for a in addresses)
     # Validate date format: accept only ISO-style dates (YYYY-MM-DD or similar)
     raw_date = sanitize_text(item.get("start_date") or "")
     date_added = raw_date if re.match(r"^\d{4}[-/]\d{2}[-/]\d{2}$", raw_date) else None
@@ -115,20 +130,26 @@ def fetch():
 
     records = load_csl_data()
     if records is None:
-        for fname in ("bis_entity_list.json", "bis_meu_list.json"):
-            with open(os.path.join(OUTPUT_DIR, fname), "w") as f:
-                json.dump([], f)
-        return [], []
+        # Leave any existing output files unchanged rather than replacing them with [].
+        print("[BIS] ERROR: No CSL data. Existing output/raw/bis_entity_list.json and "
+              "bis_meu_list.json were left unchanged.", file=sys.stderr)
+        sys.exit(1)
 
     entity_entities = [r for r in (parse_record(item, "BIS Entity List", 2)
                                    for item in records if item.get("source") == EL_SOURCE) if r]
+    meu_entities = [r for r in (parse_record(item, "BIS Military End-User List", 2)
+                                for item in records if item.get("source") == MEU_SOURCE) if r]
+    if not entity_entities or not meu_entities:
+        print(f"[BIS] ERROR: Found {len(entity_entities)} Entity List and {len(meu_entities)} "
+              "MEU List records. The data source format may have changed. Existing output "
+              "files were left unchanged.", file=sys.stderr)
+        sys.exit(1)
+
     out_el = os.path.join(OUTPUT_DIR, "bis_entity_list.json")
     with open(out_el, "w", encoding="utf-8") as f:
         json.dump(entity_entities, f, indent=2, ensure_ascii=False)
     print(f"[BIS Entity List] {len(entity_entities)} entities -> {out_el}")
 
-    meu_entities = [r for r in (parse_record(item, "BIS Military End-User List", 2)
-                                for item in records if item.get("source") == MEU_SOURCE) if r]
     out_meu = os.path.join(OUTPUT_DIR, "bis_meu_list.json")
     with open(out_meu, "w", encoding="utf-8") as f:
         json.dump(meu_entities, f, indent=2, ensure_ascii=False)
