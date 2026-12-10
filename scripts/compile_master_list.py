@@ -10,8 +10,14 @@ Outputs:
   output/changes_YYYYMMDD.csv  (only when --diff is passed)
 
 Usage:
-  python compile_master_list.py           # standard compile
-  python compile_master_list.py --diff    # compile + diff against last snapshot
+  python compile_master_list.py                # standard compile
+  python compile_master_list.py --diff         # compile + diff against last snapshot
+  python compile_master_list.py --allow-empty  # compile even if a source is empty
+
+If any raw source file contains zero entities, or cannot be loaded, the script
+lists the affected files on stderr and exits with status 1 before writing any
+output. --allow-empty overrides this; the missing sources are then recorded at
+the top of run_summary.txt.
 """
 
 import csv
@@ -77,6 +83,8 @@ def load_all_raw():
         sys.exit(1)
 
     source_counts = {}
+    empty_sources = []
+    failed_files = []
     for path in raw_files:
         fname = os.path.basename(path)
         # CWE-73: Validate path is inside expected RAW_DIR before opening
@@ -84,6 +92,7 @@ def load_all_raw():
         expected_dir = os.path.realpath(RAW_DIR)
         if not resolved.startswith(expected_dir + os.sep):
             print(f"  WARNING: Skipping {fname} -- path outside expected directory")
+            failed_files.append(fname)
             continue
         try:
             with open(resolved, encoding="utf-8") as f:
@@ -97,10 +106,12 @@ def load_all_raw():
                 source_counts[src] = source_counts.get(src, 0) + count
             else:
                 source_counts[fname] = 0
+                empty_sources.append(fname)
         except Exception as e:
             print(f"  WARNING: Could not load {fname}: {e}")
+            failed_files.append(fname)
 
-    return all_entities, source_counts
+    return all_entities, source_counts, empty_sources, failed_files
 
 
 def merge_into(existing, new_entity):
@@ -243,13 +254,29 @@ def compute_diff(current_entities, prior_path, compiled_date):
     return changes
 
 
-def compile_master_list(run_diff=False):
+def compile_master_list(run_diff=False, allow_empty=False):
     os.makedirs(OUT_DIR, exist_ok=True)
     today = date.today().strftime("%Y%m%d")
     compiled_date = date.today().isoformat()
 
     print("\n=== Loading raw source files ===")
-    all_entities, source_counts = load_all_raw()
+    all_entities, source_counts, empty_sources, failed_files = load_all_raw()
+
+    if empty_sources or failed_files:
+        for fname in empty_sources:
+            print(f"  EMPTY SOURCE (0 entities): {fname}", file=sys.stderr)
+        for fname in failed_files:
+            print(f"  RAW FILE NOT LOADED: {fname}", file=sys.stderr)
+        if not allow_empty:
+            print(
+                "ERROR: one or more sources are empty or could not be loaded, so the "
+                "compiled list would be incomplete. No output was written.\n"
+                "Re-run the fetch script for each source above, or pass --allow-empty "
+                "to compile anyway.",
+                file=sys.stderr,
+            )
+            sys.exit(1)
+        print("WARNING: --allow-empty set; compiling an INCOMPLETE list.", file=sys.stderr)
     print(f"\nTotal before dedup: {len(all_entities)}")
 
     print("\n=== Deduplicating ===")
@@ -295,6 +322,11 @@ def compile_master_list(run_diff=False):
         "",
         "By source (raw counts before dedup):",
     ]
+    if empty_sources or failed_files:
+        incomplete = ["*** INCOMPLETE LIST — compiled with --allow-empty ***"]
+        incomplete += [f"  Empty source (0 entities): {fname}" for fname in empty_sources]
+        incomplete += [f"  Raw file not loaded: {fname}" for fname in failed_files]
+        summary_lines[4:4] = incomplete + [""]
     for src, count in sorted(source_counts.items()):
         flag = " *** 0 ENTITIES — FETCH MAY HAVE FAILED ***" if count == 0 else ""
         summary_lines.append(f"  {src}: {count}{flag}")
@@ -343,4 +375,5 @@ def compile_master_list(run_diff=False):
 
 if __name__ == "__main__":
     run_diff = "--diff" in sys.argv
-    compile_master_list(run_diff=run_diff)
+    allow_empty = "--allow-empty" in sys.argv
+    compile_master_list(run_diff=run_diff, allow_empty=allow_empty)

@@ -56,6 +56,14 @@ Each fetcher writes a normalized JSON file to `output/raw/`. `compile_master_lis
 - `output/prohibited_entities_YYYYMMDD.csv`
 - `output/prohibited_entities_YYYYMMDD.json`
 
+If any file in `output/raw/` contains zero entities or cannot be loaded, `compile_master_list.py` lists the affected files and exits with a non-zero status without writing any output. This prevents a failed fetch from silently dropping a whole source list from the consolidated output. To compile anyway, pass `--allow-empty`:
+
+```bash
+python compile_master_list.py --allow-empty
+```
+
+The empty or unreadable sources are then recorded at the top of `output/run_summary.txt`.
+
 ### Output schema
 
 `entity_name | aka | country | source_list | list_category | date_added | federal_register_cite | notes | compiled_date`
