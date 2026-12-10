@@ -1,0 +1,5 @@
+requests==2.34.2
+beautifulsoup4==4.15.0
+pdfplumber==0.11.11
+lxml==6.2.1
+rapidfuzz==3.14.7

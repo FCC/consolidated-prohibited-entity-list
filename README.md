@@ -32,7 +32,7 @@ These scripts compile the *named* entities on each source list. They do not perf
 Install dependencies:
 
 ```bash
-pip install requests beautifulsoup4 pandas pdfplumber lxml rapidfuzz
+pip install -r requirements.txt
 ```
 
 Run each fetcher, then compile the master list:

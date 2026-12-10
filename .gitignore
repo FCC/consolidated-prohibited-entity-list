@@ -1,0 +1,14 @@
+# Generated output. Keep only the placeholder that preserves output/raw/.
+output/*
+!output/raw/
+output/raw/*
+!output/raw/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
