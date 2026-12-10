@@ -32,7 +32,7 @@ These scripts compile the *named* entities on each source list. They do not perf
 Install dependencies:
 
 ```bash
-pip install requests beautifulsoup4 pandas pdfplumber lxml rapidfuzz
+pip install -r requirements.txt
 ```
 
 Run each fetcher, then compile the master list:
@@ -55,6 +55,18 @@ Each fetcher writes a normalized JSON file to `output/raw/`. `compile_master_lis
 
 - `output/prohibited_entities_YYYYMMDD.csv`
 - `output/prohibited_entities_YYYYMMDD.json`
+- `output/fuzzy_merges_YYYYMMDD.csv`
+- `output/run_summary.txt`
+
+Fuzzy matching merges entries whose normalized names are near-identical within the same country. A merge removes the second name from the output, so every fuzzy merge is logged to `fuzzy_merges_YYYYMMDD.csv` (kept name, merged name, country, score, and the source lists of each). Review this file after each run to confirm that no distinct entity was merged away.
+
+If any file in `output/raw/` contains zero entities or cannot be loaded, `compile_master_list.py` lists the affected files and exits with a non-zero status without writing any output. This prevents a failed fetch from silently dropping a whole source list from the consolidated output. To compile anyway, pass `--allow-empty`:
+
+```bash
+python compile_master_list.py --allow-empty
+```
+
+The empty or unreadable sources are then recorded at the top of `output/run_summary.txt`.
 
 ### Output schema
 
@@ -62,9 +74,15 @@ Each fetcher writes a normalized JSON file to `output/raw/`. `compile_master_lis
 
 ## Known limitations
 
-- **FCC Covered List and Treasury NS-CMIC List** are served in ways that resist reliable scraping (client-side rendering and a retired XML endpoint, respectively). Both scripts fall back to a hardcoded list embedded in the script itself when the live fetch fails. These hardcoded fallbacks require manual review and update whenever the source agency amends its list. See the comments in `fetch_covered_list.py` and `fetch_treasury_ns_cmic.py` for details and current verification links.
-- **NDAA §§ 5949 and 1260H** are extracted from the underlying statutory PDF text. PDF parsing of legal text is imperfect. A manually curated fallback snapshot is bundled at `references/ndaa_fallback.json` and is used if parsing returns zero results.
-- **Federal Register extraction** uses regex against notice text and should be treated as leads to verify, not confirmed entries.
+- **FCC Covered List** is served in a way that resists reliable scraping. When the live fetch returns nothing, `fetch_covered_list.py` falls back to a hardcoded list embedded in the script. That fallback requires manual review and update whenever the FCC amends the Covered List. See the comments in `fetch_covered_list.py` for the last verification date.
+- **Treasury NS-CMIC List** is fetched from an XML endpoint that appears to be retired, then scraped from the Treasury web page if the XML fetch fails. The page scrape is a heuristic and can return text that is not a company name, so check `output/raw/treasury_ns_cmic.json` before compiling. `fetch_treasury_ns_cmic.py` has no embedded fallback: if both attempts return nothing it writes an empty file, and `compile_master_list.py` will then stop unless `--allow-empty` is passed.
+- **Manual patch scripts.** Two scripts write a manually maintained snapshot in place of a live fetch. Each one overwrites the corresponding file in `output/raw/`:
+  - `patch_covered_list.py` writes `covered_list.json` from Covered List entries copied by hand from the FCC page.
+  - `patch_treasury_ns_cmic.py` writes `treasury_ns_cmic.json` from a hardcoded list of names. Its own comments say to run it if `fetch_treasury_ns_cmic.py` returns fewer than 30 entities.
+
+  These snapshots are maintained separately from the fetch scripts and can be out of date. Check them against the agency's own page before relying on them.
+- **NDAA §§ 5949 and 1260H** are not parsed from the statutory text. `fetch_ndaa_lists.py` reads both lists from a manually curated file, `references/ndaa_fallback.json`. **That file is not included in this repository.** Without it, both NDAA files are written empty, and `compile_master_list.py` will stop unless `--allow-empty` is passed, in which case the consolidated output omits both NDAA lists.
+- **Federal Register extraction** uses regex against notice text and should be treated as leads to verify, not confirmed entries. Its output is written to `output/raw/` and is therefore read by `compile_master_list.py` along with the source lists. A run that finds no candidate entries writes an empty file.
 
 Given these limitations, users are responsible for verifying the accuracy of any output produced by these scripts against the original source list published by the responsible agency. This repository is not the authoritative FCC list. The authoritative, regularly updated consolidated list is maintained at [fcc.gov/engineering-technology/prohibited-entities-list](https://www.fcc.gov/engineering-technology/prohibited-entities-list).
 

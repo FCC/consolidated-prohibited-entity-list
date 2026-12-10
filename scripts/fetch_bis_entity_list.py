@@ -1,4 +1,3 @@
-import html
 """
 fetch_bis_entity_list.py
 Downloads and parses the BIS Entity List (Supp. 4) and Military End-User List (Supp. 7).
@@ -42,7 +41,7 @@ def sanitize_text(value, max_length=1000):
         return ""
     # Strip control characters (keep printable + tab)
     value = re.sub(r"[\x00-\x08\x0b-\x1f\x7f]", "", value)
-    value = html.escape(value, quote=True)
+    # Stored as plain text. Escape at render time if this is ever written to HTML.
     return value.strip()[:max_length]
 
 

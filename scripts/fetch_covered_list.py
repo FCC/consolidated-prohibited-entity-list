@@ -9,11 +9,10 @@ Fetch strategy (tried in order):
   1. FCC JSON/API endpoint — the FCC site fetches the list data from an internal
      endpoint; we attempt to hit it directly.
   2. Static HTML parse with a longer wait + pre-rendered page heuristics.
-  3. HARDCODED FALLBACK — the Covered List is short (~6 entities as of 2026) and
-     changes rarely (FCC docket-driven, with public notice). The hardcoded list is
-     kept current here and should be manually updated whenever the FCC adds or
-     removes entities. Each entry includes a verification date and FCC docket/order
-     reference so auditors can confirm against the primary source.
+  3. HARDCODED FALLBACK — the Covered List is short (17 rows as of 2026-12) and
+     changes by FCC public notice. The hardcoded list should be manually updated
+     whenever the FCC adds, removes, or rewords an entry. The comment above the
+     list records the date it was last checked against the primary source.
 
 IMPORTANT — Two sections on the FCC page:
   1. The Covered List  — prohibited under § 2.902  ← OUTPUT this
@@ -41,74 +40,218 @@ FCC_API_CANDIDATES = [
 
 # ---------------------------------------------------------------------------
 # HARDCODED FALLBACK — update this list whenever the FCC amends the Covered List.
-# Source: FCC Supply Chain Reimbursement Program page + FCC Orders listed below.
-# Last manually verified: 2026-05 against https://www.fcc.gov/supplychain/coveredlist
+# Source: the "Covered List" tab of https://www.fcc.gov/supplychain/coveredlist
+# Last manually verified: 2026-12-09 against that page (page dated December 2, 2026).
+#
+# - entity_name is the producer or provider named in each row, or the equipment
+#   category where the row names none. "notes" carries the row's text from the
+#   page, without footnote marks, so the scope of each entry is preserved.
+# - Pacific Networks Corp and ComNet (USA) LLC share one row on the page and are
+#   recorded here as two entities.
+# - date_added is the page's "Date of Inclusion on Covered List".
+# - federal_register_cite is None throughout: that tab shows no cites.
+# - country: the page states no country for any row. "China" is retained only
+#   where this fallback already recorded it; rows added since are left blank.
+# - The page says listed producers and providers include their subsidiaries and
+#   affiliates, and that Conditional Approvals affect the scope of the list.
 # ---------------------------------------------------------------------------
 HARDCODED_COVERED_LIST = [
     {
         "entity_name": "Huawei Technologies Company",
-        "aka": ["Huawei Technologies Co., Ltd.", "Huawei"],
+        "aka": [],
         "country": "China",
         "source_list": "FCC Covered List",
         "list_category": 1,
-        "date_added": "2020-06-30",
-        "federal_register_cite": "FCC 20-73; 85 FR 42911",
-        "notes": "FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist",
+        "date_added": "2021-03-12",
+        "federal_register_cite": None,
+        "notes": "Telecommunications equipment produced by Huawei Technologies Company, including telecommunications or video surveillance services provided by such entity or using such equipment. [FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist]",
         "conditional_approval": False,
     },
     {
         "entity_name": "ZTE Corporation",
-        "aka": ["ZTE"],
-        "country": "China",
-        "source_list": "FCC Covered List",
-        "list_category": 1,
-        "date_added": "2020-06-30",
-        "federal_register_cite": "FCC 20-73; 85 FR 42911",
-        "notes": "FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist",
-        "conditional_approval": False,
-    },
-    {
-        "entity_name": "Hytera Communications Corporation Limited",
-        "aka": ["Hytera"],
+        "aka": [],
         "country": "China",
         "source_list": "FCC Covered List",
         "list_category": 1,
         "date_added": "2021-03-12",
-        "federal_register_cite": "FCC 21-20; 86 FR 2780",
-        "notes": "FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist",
+        "federal_register_cite": None,
+        "notes": "Telecommunications equipment produced by ZTE Corporation, including telecommunications or video surveillance services provided by such entity or using such equipment. [FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist]",
         "conditional_approval": False,
     },
     {
-        "entity_name": "Hangzhou Hikvision Digital Technology Company Limited",
-        "aka": ["Hikvision", "HIKVISION"],
+        "entity_name": "Hytera Communications Corporation",
+        "aka": [],
         "country": "China",
         "source_list": "FCC Covered List",
         "list_category": 1,
         "date_added": "2021-03-12",
-        "federal_register_cite": "FCC 21-20; 86 FR 2780",
-        "notes": "FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist",
+        "federal_register_cite": None,
+        "notes": "Video surveillance and telecommunications equipment produced by Hytera Communications Corporation, to the extent it is used for the purpose of public safety, security of government facilities, physical security surveillance of critical infrastructure, and other national security purposes, including telecommunications or video surveillance services provided by such entity or using such equipment. [FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist]",
         "conditional_approval": False,
     },
     {
-        "entity_name": "Dahua Technology Company Limited",
-        "aka": ["Dahua", "Zhejiang Dahua Technology Co., Ltd."],
+        "entity_name": "Hangzhou Hikvision Digital Technology Company",
+        "aka": [],
         "country": "China",
         "source_list": "FCC Covered List",
         "list_category": 1,
         "date_added": "2021-03-12",
-        "federal_register_cite": "FCC 21-20; 86 FR 2780",
-        "notes": "FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist",
+        "federal_register_cite": None,
+        "notes": "Video surveillance and telecommunications equipment produced by Hangzhou Hikvision Digital Technology Company, to the extent it is used for the purpose of public safety, security of government facilities, physical security surveillance of critical infrastructure, and other national security purposes, including telecommunications or video surveillance services provided by such entity or using such equipment. [FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist]",
         "conditional_approval": False,
     },
     {
-        "entity_name": "Pacific Network Corp",
-        "aka": ["China Telecom (Americas)"],
+        "entity_name": "Dahua Technology Company",
+        "aka": [],
         "country": "China",
         "source_list": "FCC Covered List",
         "list_category": 1,
-        "date_added": "2022-11-25",
-        "federal_register_cite": "FCC 22-92; 87 FR 72286",
-        "notes": "FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist",
+        "date_added": "2021-03-12",
+        "federal_register_cite": None,
+        "notes": "Video surveillance and telecommunications equipment produced by Dahua Technology Company, to the extent it is used for the purpose of public safety, security of government facilities, physical security surveillance of critical infrastructure, and other national security purposes, including telecommunications or video surveillance services provided by such entity or using such equipment. [FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist]",
+        "conditional_approval": False,
+    },
+    {
+        "entity_name": "AO Kaspersky Lab",
+        "aka": [],
+        "country": "",
+        "source_list": "FCC Covered List",
+        "list_category": 1,
+        "date_added": "2022-03-25",
+        "federal_register_cite": None,
+        "notes": "Information security products, solutions, and services supplied, directly or indirectly, by AO Kaspersky Lab or any of its predecessors, successors, parents, subsidiaries, or affiliates. [FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist]",
+        "conditional_approval": False,
+    },
+    {
+        "entity_name": "China Mobile International USA Inc.",
+        "aka": [],
+        "country": "",
+        "source_list": "FCC Covered List",
+        "list_category": 1,
+        "date_added": "2022-03-25",
+        "federal_register_cite": None,
+        "notes": "International telecommunications services provided by China Mobile International USA Inc. subject to section 214 of the Communications Act of 1934. [FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist]",
+        "conditional_approval": False,
+    },
+    {
+        "entity_name": "China Telecom (Americas) Corp.",
+        "aka": [],
+        "country": "",
+        "source_list": "FCC Covered List",
+        "list_category": 1,
+        "date_added": "2022-03-25",
+        "federal_register_cite": None,
+        "notes": "Telecommunications services provided by China Telecom (Americas) Corp. subject to section 214 of the Communications Act of 1934. [FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist]",
+        "conditional_approval": False,
+    },
+    {
+        "entity_name": "Pacific Networks Corp",
+        "aka": [],
+        "country": "China",
+        "source_list": "FCC Covered List",
+        "list_category": 1,
+        "date_added": "2022-09-20",
+        "federal_register_cite": None,
+        "notes": "International telecommunications services provided by Pacific Networks Corp and its wholly-owned subsidiary ComNet (USA) LLC subject to section 214 of the Communications Act of 1934. [FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist]",
+        "conditional_approval": False,
+    },
+    {
+        "entity_name": "ComNet (USA) LLC",
+        "aka": [],
+        "country": "",
+        "source_list": "FCC Covered List",
+        "list_category": 1,
+        "date_added": "2022-09-20",
+        "federal_register_cite": None,
+        "notes": "International telecommunications services provided by Pacific Networks Corp and its wholly-owned subsidiary ComNet (USA) LLC subject to section 214 of the Communications Act of 1934. [FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist]",
+        "conditional_approval": False,
+    },
+    {
+        "entity_name": "China Unicom (Americas) Operations Limited",
+        "aka": [],
+        "country": "",
+        "source_list": "FCC Covered List",
+        "list_category": 1,
+        "date_added": "2022-09-20",
+        "federal_register_cite": None,
+        "notes": "International telecommunications services provided by China Unicom (Americas) Operations Limited subject to section 214 of the Communications Act of 1934. [FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist]",
+        "conditional_approval": False,
+    },
+    {
+        "entity_name": "Kaspersky Lab, Inc.",
+        "aka": [],
+        "country": "",
+        "source_list": "FCC Covered List",
+        "list_category": 1,
+        "date_added": "2024-07-23",
+        "federal_register_cite": None,
+        "notes": "Cybersecurity and anti-virus software produced or provided by Kaspersky Lab, Inc. or any of its successors and assignees. [FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist]",
+        "conditional_approval": False,
+    },
+    {
+        "entity_name": "Uncrewed aircraft systems (UAS) and UAS critical components produced in a foreign country",
+        "aka": [],
+        "country": "",
+        "source_list": "FCC Covered List",
+        "list_category": 1,
+        "date_added": "2025-12-22",
+        "federal_register_cite": None,
+        "notes": "Uncrewed aircraft systems (UAS) and UAS critical components produced in a foreign country, except: (a) UAS and UAS critical components included on the Defense Contract Management Agency's (DCMA's) Blue UAS Cleared List, until January 1, 2028; (b) UAS and UAS critical components that qualify as \"domestic end products\" under the Buy American Standard, 48 CFR 25.101(a), until January 1, 2028; (c) devices which have been granted a Conditional Approval by DoW or DHS; and (d) foreign-produced \"Toy Drones,\" as defined in the National Security Determination, and \"Toy Drones that contain foreign-produced components.\" All communications and video surveillance equipment and services listed in Section 1709(a)(1) of the FY25 National Defense Authorization Act (Pub. L. 118-159). [FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist]",
+        "conditional_approval": False,
+    },
+    {
+        "entity_name": "Routers produced in a foreign country",
+        "aka": [],
+        "country": "",
+        "source_list": "FCC Covered List",
+        "list_category": 1,
+        "date_added": "2026-03-23",
+        "federal_register_cite": None,
+        "notes": "Routers produced in a foreign country, except routers which have been granted a Conditional Approval by DoW or DHS. [FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist]",
+        "conditional_approval": False,
+    },
+    {
+        "entity_name": "Digitalsystem Technology Inc.",
+        "aka": [],
+        "country": "",
+        "source_list": "FCC Covered List",
+        "list_category": 1,
+        "date_added": "2026-07-07",
+        "federal_register_cite": None,
+        "notes": "International telecommunications services provided by Digitalsystem Technology Inc., subject to section 214 of the Communications Act of 1934. [FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist]",
+        "conditional_approval": False,
+    },
+    {
+        "entity_name": "Foreign-produced advanced robotic devices",
+        "aka": [],
+        "country": "",
+        "source_list": "FCC Covered List",
+        "list_category": 1,
+        "date_added": "2026-07-28",
+        "federal_register_cite": None,
+        "notes": "Foreign-produced advanced robotic devices, except advanced robotic devices which have been granted a Conditional Approval by DoW. [FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist]",
+        "conditional_approval": False,
+    },
+    {
+        "entity_name": "Foreign-produced power inverters",
+        "aka": [],
+        "country": "",
+        "source_list": "FCC Covered List",
+        "list_category": 1,
+        "date_added": "2026-07-28",
+        "federal_register_cite": None,
+        "notes": "Foreign-produced power inverters, except power inverters which have been granted a Conditional Approval by DoW or DHS. [FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist]",
+        "conditional_approval": False,
+    },
+    {
+        "entity_name": "RETN US LLC",
+        "aka": [],
+        "country": "",
+        "source_list": "FCC Covered List",
+        "list_category": 1,
+        "date_added": "2026-12-02",
+        "federal_register_cite": None,
+        "notes": "Certain communications services provided by RETN US LLC, specifically: (a) internet connectivity services using long- and short-haul network infrastructure, including internet protocol (IP) transit, peering, remote internet exchange (IX) access, and border gateway protocol (BGP) routing services; (b) private network services involving hardware and software integral to core networking systems, including point-to-point connectivity and ethernet private networking service (c) cloud-based, distributed computing, or data center interconnection services, including colocation; and (d) Distributed Denial of Service mitigation services, including network and IP traffic filtering and monitoring services. [FCC Covered List — hardcoded fallback; verify at fcc.gov/supplychain/coveredlist]",
         "conditional_approval": False,
     },
 ]
