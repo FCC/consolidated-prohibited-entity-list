@@ -1,4 +1,3 @@
-import html
 """
 fetch_treasury_ns_cmic.py
 Fetches the Treasury NS-CMIC (Non-SDN Chinese Military-Industrial Complex Companies) list.
@@ -28,7 +27,7 @@ def sanitize_text(value, max_length=1000):
     value = re.sub(r"<[^>]*>", "", value)
     # Remove control characters (keep printable + tab)
     value = re.sub(r"[\x00-\x08\x0b-\x1f\x7f]", "", value)
-    value = html.escape(value, quote=True)
+    # Stored as plain text. Escape at render time if this is ever written to HTML.
     return value.strip()[:max_length]
 
 OUTPUT_DIR = os.path.join(os.path.dirname(__file__), "..", "output", "raw")
