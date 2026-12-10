@@ -55,6 +55,10 @@ Each fetcher writes a normalized JSON file to `output/raw/`. `compile_master_lis
 
 - `output/prohibited_entities_YYYYMMDD.csv`
 - `output/prohibited_entities_YYYYMMDD.json`
+- `output/fuzzy_merges_YYYYMMDD.csv`
+- `output/run_summary.txt`
+
+Fuzzy matching merges entries whose normalized names are near-identical within the same country. A merge removes the second name from the output, so every fuzzy merge is logged to `fuzzy_merges_YYYYMMDD.csv` (kept name, merged name, country, score, and the source lists of each). Review this file after each run to confirm that no distinct entity was merged away.
 
 If any file in `output/raw/` contains zero entities or cannot be loaded, `compile_master_list.py` lists the affected files and exits with a non-zero status without writing any output. This prevents a failed fetch from silently dropping a whole source list from the consolidated output. To compile anyway, pass `--allow-empty`:
 

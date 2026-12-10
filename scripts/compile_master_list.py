@@ -7,6 +7,7 @@ Outputs:
   output/prohibited_entities_YYYYMMDD.csv
   output/prohibited_entities_YYYYMMDD.json
   output/run_summary.txt
+  output/fuzzy_merges_YYYYMMDD.csv  (every fuzzy merge, for human review)
   output/changes_YYYYMMDD.csv  (only when --diff is passed)
 
 Usage:
@@ -59,6 +60,15 @@ CATEGORY_LABELS = {
     2: "Statutory Source List (§ 2.902(2))",
     3: "Foreign Adversary (§ 2.902(3))",
 }
+
+FUZZY_MERGE_FIELDS = [
+    "kept_entity_name",
+    "merged_entity_name",
+    "country",
+    "score",
+    "kept_source_list",
+    "merged_source_list",
+]
 
 DIFF_FIELDS = ["entity_name", "country", "source_list", "change_type", "compiled_date"]
 
@@ -153,6 +163,9 @@ def deduplicate_fuzzy(entities):
     Two-pass dedup:
       Pass 1: exact key match (fast)
       Pass 2: rapidfuzz near-match within same country (catches name variants)
+
+    Returns (entities, merge_log). merge_log has one row per fuzzy merge so a
+    reviewer can confirm that each merged name really is the same entity.
     """
     # Pass 1
     deduped = deduplicate_exact(entities)
@@ -166,6 +179,7 @@ def deduplicate_fuzzy(entities):
 
     merged = set()
     fuzzy_merge_count = 0
+    merge_log = []
 
     for country, indices in by_country.items():
         if len(indices) < 2:
@@ -180,13 +194,21 @@ def deduplicate_fuzzy(entities):
                     continue
                 score = fuzz.token_sort_ratio(norm_name, norm_name2)
                 if score >= FUZZY_THRESHOLD:
+                    merge_log.append({
+                        "kept_entity_name": deduped[i].get("entity_name", ""),
+                        "merged_entity_name": deduped[i2].get("entity_name", ""),
+                        "country": deduped[i].get("country", ""),
+                        "score": round(score, 2),
+                        "kept_source_list": deduped[i].get("source_list", ""),
+                        "merged_source_list": deduped[i2].get("source_list", ""),
+                    })
                     merge_into(deduped[i], deduped[i2])
                     merged.add(i2)
                     fuzzy_merge_count += 1
 
     result = [e for i, e in enumerate(deduped) if i not in merged]
     print(f"  After fuzzy dedup (threshold={FUZZY_THRESHOLD}): {len(result)} ({fuzzy_merge_count} fuzzy merges)")
-    return result
+    return result, merge_log
 
 
 def deduplicate(entities):
@@ -195,7 +217,7 @@ def deduplicate(entities):
     else:
         result = deduplicate_exact(entities)
         print(f"  After exact dedup: {len(result)}")
-        return result
+        return result, []
 
 
 def find_last_snapshot():
@@ -280,7 +302,7 @@ def compile_master_list(run_diff=False, allow_empty=False):
     print(f"\nTotal before dedup: {len(all_entities)}")
 
     print("\n=== Deduplicating ===")
-    deduped = deduplicate(all_entities)
+    deduped, fuzzy_merges = deduplicate(all_entities)
     print(f"Final total:        {len(deduped)}")
 
     # Add compiled_date, normalize aka for CSV, add category label
@@ -312,6 +334,16 @@ def compile_master_list(run_diff=False, allow_empty=False):
         json.dump(deduped, f, indent=2, ensure_ascii=False)
     print(f"→ JSON: {json_path}")
 
+    # Write fuzzy merge log
+    fuzzy_path = None
+    if FUZZY_AVAILABLE:
+        fuzzy_path = os.path.join(OUT_DIR, f"fuzzy_merges_{today}.csv")
+        with open(fuzzy_path, "w", newline="", encoding="utf-8") as f:
+            writer = csv.DictWriter(f, fieldnames=FUZZY_MERGE_FIELDS)
+            writer.writeheader()
+            writer.writerows(fuzzy_merges)
+        print(f"→ Fuzzy merge log: {fuzzy_path} ({len(fuzzy_merges)} merges)")
+
     # Build summary
     summary_lines = [
         "FCC § 2.902 Prohibited Entities Master List",
@@ -319,6 +351,13 @@ def compile_master_list(run_diff=False, allow_empty=False):
         f"Fuzzy dedup: {'enabled (rapidfuzz)' if FUZZY_AVAILABLE else 'disabled — install rapidfuzz'}",
         "",
         f"Total entities (deduplicated): {len(deduped)}",
+    ]
+    if fuzzy_path:
+        summary_lines.append(
+            f"Fuzzy merges (threshold {FUZZY_THRESHOLD}): {len(fuzzy_merges)} "
+            f"— review each in fuzzy_merges_{today}.csv"
+        )
+    summary_lines += [
         "",
         "By source (raw counts before dedup):",
     ]
